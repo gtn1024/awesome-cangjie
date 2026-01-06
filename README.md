@@ -164,6 +164,7 @@
 - [cjoy](https://gitcode.com/Cangjie-SIG/cjoy) - 一个高性能、可扩展、轻量、省心的仓颉 Web 框架。Rest，宏路由，Json，中间件，参数绑定与校验，文件上传下载，MCP...
 - [spire](https://gitcode.com/soulsoft/spire) - Spire (天擎) 一个基于仓颉语言开发、借鉴 ASP.NET Core 设计哲学的现代化 Web 框架。我们与仓颉官方团队共同研发，致力于打造轻量级、高性能、可扩展的应用开发体验。
 - [tea](https://gitcode.com/yishengTH/tea) - 轻量级、函数式、高效的 HTTP Web 框架。
+- [tang](https://github.com/ystyle/tang) - 一个基于仓颉语言的高性能 Web 框架，受 Fiber 启发。
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - 轻量级 Http 服务框架。
 - [fountain](https://gitcode.com/Cangjie-TPC/fountain) - 一个用于服务器应用开发的综合工具库。
 - [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) - 基于仓颉实现的 Mustache 模板引擎。

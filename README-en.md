@@ -164,6 +164,7 @@ English | [中文](README.md)
 - [cjoy](https://gitcode.com/Cangjie-SIG/cjoy) - A high-performance, scalable, lightweight, and easy-to-use Cangjie web framework. RESTful, macro routing, JSON, middleware, parameter binding and validation, file upload/download, MCP...
 - [spire](https://gitcode.com/soulsoft/spire) - Spire is a modern web framework developed in Cangjie, inspired by ASP.NET Core design philosophy. Developed jointly with the Cangjie official team, dedicated to creating a lightweight, high-performance, scalable application development experience.
 - [tea](https://gitcode.com/yishengTH/tea) - Lightweight, functional, efficient HTTP web framework.
+- [tang](https://github.com/ystyle/tang) - A high-performance web framework for Cangjie inspired by Fiber.
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - Lightweight HTTP service framework.
 - [fountain](https://gitcode.com/Cangjie-TPC/fountain) - A comprehensive toolkit for server application development.
 - [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) - Mustache template engine implemented in Cangjie.

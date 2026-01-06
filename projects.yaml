@@ -914,6 +914,18 @@ projects:
       en: Lightweight, functional, efficient HTTP web framework.
     tags: [web, framework, functional]
 
+  - id: tang
+    name:
+      zh: tang
+      en: tang
+    category: web
+    repository: https://github.com/ystyle/tang
+    package: tang
+    description:
+      zh: 一个基于仓颉语言的高性能 Web 框架，受 Fiber 启发。
+      en: A high-performance web framework for Cangjie inspired by Fiber.
+    tags: [web, framework, fiber]
+
   - id: easyapi
     name:
       zh: easyapi
