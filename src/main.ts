@@ -11,7 +11,19 @@ const router = createRouter({
       name: 'home',
       component: () => import('./views/Home.vue'),
     },
+    {
+      path: '/project/:id',
+      name: 'project-detail',
+      component: () => import('./views/ProjectDetail.vue'),
+    },
+    {
+      path: '/:pathMatch(.*)*',
+      redirect: '/',
+    },
   ],
+  scrollBehavior(_to, _from, savedPosition) {
+    return savedPosition || { top: 0 }
+  },
 })
 
 const app = createApp(App)

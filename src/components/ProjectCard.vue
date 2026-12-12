@@ -1,21 +1,9 @@
 <script setup lang="ts">
 import type { Ref } from 'vue'
+import type { Category, LocalizedText, Project } from '../types/project'
 import { inject } from 'vue'
-
-interface Category {
-  id: string
-  name: { zh: string, en: string }
-  icon: string
-  description: { zh: string, en: string }
-}
-
-interface Project {
-  name: { zh: string, en: string }
-  category: string
-  repository: string
-  description: { zh: string, en: string }
-  tags: string[]
-}
+import { RouterLink } from 'vue-router'
+import { hostFrom } from '../composables/useProjectsData'
 
 defineProps<{
   project: Project
@@ -23,32 +11,23 @@ defineProps<{
 }>()
 
 const locale = inject<Ref<'zh' | 'en'>>('locale')
+const t = inject<(_zh: string, _en: string) => string>('t')!
 
-function getText(obj: { zh: string, en: string }) {
+function getText(obj: LocalizedText) {
   return locale?.value === 'zh' ? obj.zh : obj.en
-}
-
-// Derive a clean host label (github / gitcode) from the repository URL.
-function hostFrom(url: string): string {
-  try {
-    return new URL(url).host.replace(/^www\./, '')
-  }
-  catch {
-    return 'Repository'
-  }
 }
 </script>
 
 <template>
-  <a
-    :href="project.repository"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="group relative flex flex-col card card-interactive p-5"
-  >
+  <article class="group relative flex flex-col card card-interactive p-5">
     <div class="flex items-start justify-between gap-3 mb-2">
       <h4 class="text-[15px] font-semibold text-gray-900 dark:text-gray-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-        {{ getText(project.name) }}
+        <RouterLink
+          :to="{ name: 'project-detail', params: { id: project.id } }"
+          class="after:absolute after:inset-0 focus:outline-none"
+        >
+          {{ getText(project.name) }}
+        </RouterLink>
       </h4>
       <span v-if="category" class="shrink-0 text-xs font-mono text-gray-400 dark:text-gray-600 pt-0.5">
         {{ getText(category.name) }}
@@ -67,12 +46,19 @@ function hostFrom(url: string): string {
       >
         <span class="text-gray-300 dark:text-gray-700 mr-0.5">#</span>{{ tag }}
       </span>
-      <span class="ml-auto inline-flex items-center gap-1 text-xs text-gray-400 dark:text-gray-600 font-mono">
+      <a
+        :href="project.repository"
+        target="_blank"
+        rel="noopener noreferrer"
+        :title="t(`直达源码仓库 (${hostFrom(project.repository)})`, `Open repository (${hostFrom(project.repository)})`)"
+        :aria-label="t(`直达 ${getText(project.name)} 源码仓库`, `Open ${getText(project.name)} repository`)"
+        class="relative z-10 ml-auto inline-flex items-center gap-1 text-xs text-gray-400 dark:text-gray-600 hover:text-blue-600 dark:hover:text-blue-400 font-mono transition-colors"
+      >
         {{ hostFrom(project.repository) }}
-        <svg class="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg class="w-3 h-3 opacity-60 group-hover:opacity-100 transition-opacity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M7 17 17 7M7 7h10v10" />
         </svg>
-      </span>
+      </a>
     </div>
-  </a>
+  </article>
 </template>

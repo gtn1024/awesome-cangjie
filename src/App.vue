@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, provide, ref } from 'vue'
-import { RouterView } from 'vue-router'
+import { RouterLink, RouterView } from 'vue-router'
 import Busuanzi from './components/Busuanzi.vue'
 
 const isDark = ref(false)
@@ -66,7 +66,7 @@ onMounted(() => {
     <header class="sticky top-0 z-50 border-b border-gray-200 dark:border-dark-border bg-white/85 dark:bg-dark-bg/85 backdrop-blur-md">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="flex h-14 items-center justify-between">
-          <a href="/" class="flex items-center gap-2.5 group">
+          <RouterLink to="/" class="flex items-center gap-2.5 group">
             <img src="/cangjie-logo.svg" alt="" class="w-7 h-7 shrink-0">
             <span class="flex flex-col leading-none">
               <span class="text-[15px] font-semibold tracking-tight text-gray-900 dark:text-gray-100">
@@ -76,7 +76,7 @@ onMounted(() => {
                 {{ t('仓颉生态精选', 'Curated Cangjie ecosystem') }}
               </span>
             </span>
-          </a>
+          </RouterLink>
 
           <nav class="flex items-center gap-1 sm:gap-2">
             <a

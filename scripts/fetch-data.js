@@ -34,6 +34,9 @@ try {
       throw new Error(`项目 ID 重复: ${item.id}`)
     }
     pids.add(item.id)
+    if (item.package !== undefined && (typeof item.package !== 'string' || item.package.trim().length === 0)) {
+      throw new Error(`项目 ${item.id} 的 package 字段必须为非空字符串`)
+    }
   }
 
   // 写入 JSON 文件

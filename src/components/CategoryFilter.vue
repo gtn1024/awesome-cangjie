@@ -1,13 +1,7 @@
 <script setup lang="ts">
 import type { Ref } from 'vue'
+import type { Category } from '../types/project'
 import { inject } from 'vue'
-
-interface Category {
-  id: string
-  name: { zh: string, en: string }
-  icon: string
-  description: { zh: string, en: string }
-}
 
 defineProps<{
   categories: Category[]

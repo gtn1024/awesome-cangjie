@@ -1,43 +1,61 @@
 <script setup lang="ts">
 import type { Ref } from 'vue'
-import { computed, inject, onMounted, ref } from 'vue'
+import type { LocalizedText } from '../types/project'
+import { computed, inject, ref, watchEffect } from 'vue'
+import { useRoute } from 'vue-router'
 import CategoryFilter from '../components/CategoryFilter.vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import SearchBar from '../components/SearchBar.vue'
-
-interface Category {
-  id: string
-  name: { zh: string, en: string }
-  icon: string
-  description: { zh: string, en: string }
-}
-
-interface Project {
-  name: { zh: string, en: string }
-  category: string
-  repository: string
-  description: { zh: string, en: string }
-  tags: string[]
-}
-
-interface Data {
-  categories: Category[]
-  projects: Project[]
-}
+import { useProjectsData } from '../composables/useProjectsData'
 
 const locale = inject<Ref<'zh' | 'en'>>('locale')
-const t = inject<(zh: string, en: string) => string>('t')!
+const t = inject<(_zh: string, _en: string) => string>('t')!
+const route = useRoute()
 
-const data = ref<Data>({ categories: [], projects: [] })
+const { data } = useProjectsData()
 const selectedCategory = ref<string>('all')
 const searchQuery = ref('')
 
-onMounted(async () => {
-  const response = await fetch('/data/projects.json')
-  data.value = await response.json()
+function syncFiltersFromRoute() {
+  const queryCategory = typeof route.query.category === 'string' ? route.query.category : ''
+  if (queryCategory === 'all') {
+    selectedCategory.value = 'all'
+  }
+  else if (queryCategory) {
+    const exists = data.value.categories.some(c => c.id === queryCategory)
+    selectedCategory.value = exists || data.value.categories.length === 0 ? queryCategory : 'all'
+  }
+  else {
+    selectedCategory.value = 'all'
+  }
+
+  const querySearch = typeof route.query.q === 'string' ? route.query.q : ''
+  searchQuery.value = querySearch
+}
+
+watchEffect(() => {
+  // Re-validate selectedCategory once categories finish loading if coming from /?category=...
+  if (selectedCategory.value !== 'all' && data.value.categories.length > 0) {
+    const exists = data.value.categories.some(c => c.id === selectedCategory.value)
+    if (!exists) {
+      selectedCategory.value = 'all'
+    }
+  }
 })
 
-function getText(obj: { zh: string, en: string } | string) {
+watchEffect(() => {
+  void route.query.category
+  void route.query.q
+  syncFiltersFromRoute()
+})
+
+watchEffect(() => {
+  document.title = locale?.value === 'zh'
+    ? 'Awesome Cangjie - 精选的仓颉框架、库和资源'
+    : 'Awesome Cangjie - Curated Cangjie ecosystem'
+})
+
+function getText(obj: LocalizedText | string) {
   if (typeof obj === 'string')
     return obj
   return locale?.value === 'zh' ? obj.zh : obj.en
@@ -58,8 +76,9 @@ const filteredProjects = computed(() => {
       const name = getText(p.name).toLowerCase()
       const desc = getText(p.description).toLowerCase()
       const tags = p.tags.join(' ').toLowerCase()
+      const pkg = p.package?.toLowerCase() || ''
 
-      return name.includes(query) || desc.includes(query) || tags.includes(query)
+      return name.includes(query) || desc.includes(query) || tags.includes(query) || pkg.includes(query)
     })
   }
 
@@ -138,7 +157,7 @@ const totalProjects = computed(() => data.value.projects.length)
       <div v-else class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         <ProjectCard
           v-for="project in filteredProjects"
-          :key="getText(project.name)"
+          :key="project.id"
           :project="project"
           :category="data.categories.find(c => c.id === project.category)"
         />

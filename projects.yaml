@@ -285,6 +285,7 @@ projects:
       en: cangjie_toml
     category: configuration
     repository: https://gitcode.com/PermissionDog/cangjie_toml
+    package: cangjie_toml
     description:
       zh: 仓颉的 TOML 解析器。
       en: TOML parser for Cangjie.
@@ -406,6 +407,7 @@ projects:
       en: sqlsharp
     category: database
     repository: https://gitcode.com/soulsoft/sqlsharp
+    package: sqlsharp
     description:
       zh: 一款灵感来自 C# 的 ADO.NET + Dapper 设计的 ORM。
       en: An ORM inspired by C#'s ADO.NET + Dapper design.
@@ -615,6 +617,7 @@ projects:
       en: cjdotenv
     category: misc
     repository: https://github.com/gtn1024/cjdotenv
+    package: cjdotenv
     description:
       zh: 仓颉库用于从 .env 加载环境变量。
       en: Cangjie library for loading environment variables from .env files.
@@ -626,6 +629,7 @@ projects:
       en: cjxe
     category: cli
     repository: https://github.com/gtn1024/cjxe
+    package: cjxe
     description:
       zh: 仓颉的快速命令行参数解析器。
       en: Fast command-line argument parser for Cangjie.
@@ -813,6 +817,7 @@ projects:
       en: stats4cj
     category: science
     repository: https://gitcode.com/Chemxy/stats4cj
+    package: stats4cj
     description:
       zh: 由仓颉实现的数学统计库。
       en: Mathematical statistics library implemented in Cangjie.
@@ -868,6 +873,7 @@ projects:
       en: cjoy
     category: web
     repository: https://gitcode.com/Cangjie-SIG/cjoy
+    package: cjoy
     description:
       zh: 一个高性能、可扩展、轻量、省心的仓颉 Web 框架。Rest，宏路由，Json，中间件，参数绑定与校验，文件上传下载，MCP...
       en: A high-performance, scalable, lightweight, and easy-to-use Cangjie web framework. RESTful, macro routing, JSON, middleware, parameter binding and validation, file upload/download, MCP...
@@ -890,6 +896,7 @@ projects:
       en: tea
     category: web
     repository: https://gitcode.com/yishengTH/tea
+    package: tea
     description:
       zh: 轻量级、函数式、高效的 HTTP Web 框架。
       en: Lightweight, functional, efficient HTTP web framework.
@@ -967,6 +974,7 @@ projects:
       en: termcolor
     category: cli
     repository: https://github.com/gtn1024/termcolor
+    package: termcolor
     description:
       zh: 仓颉极简的终端 ANSI 颜色格式化库，零依赖，支持嵌套颜色组合与可禁用颜色。
       en: The tiniest terminal output formatting library with ANSI colors for Cangjie, zero dependencies, supporting nested color composition and disableable colors.
