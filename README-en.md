@@ -81,6 +81,7 @@ English | [中文](README.md)
 - [mqtt4cj](https://gitcode.com/Cangjie-TPC/mqtt4cj) - MQTT message queue telemetry transport protocol library.
 - [s3-sdk](https://gitcode.com/Cangjie-TPC/s3-sdk) - AWS S3 client SDK implementation for Cangjie.
 - [gateway-cj](https://gitcode.com/Cangjie-SIG/gateway-cj) - Microservice gateway implemented in Cangjie.
+- [nacos](https://gitcode.com/soulsoft/nacos) - Nacos SDK for Cangjie implementing core service registration and discovery features, including instance registration/deregistration, health-based discovery, change subscription, UDP real-time push, two-level local caching, and authentication.
 
 ### eBPF
 
@@ -164,7 +165,7 @@ English | [中文](README.md)
 - [spire](https://gitcode.com/soulsoft/spire) - Spire is a modern web framework developed in Cangjie, inspired by ASP.NET Core design philosophy. Developed jointly with the Cangjie official team, dedicated to creating a lightweight, high-performance, scalable application development experience.
 - [tea](https://gitcode.com/yishengTH/tea) - Lightweight, functional, efficient HTTP web framework.
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - Lightweight HTTP service framework.
-- [fountain](https://gitcode.com/Cangjie-SIG/fountain) - A comprehensive toolkit for server application development.
+- [fountain](https://gitcode.com/Cangjie-TPC/fountain) - A comprehensive toolkit for server application development.
 - [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) - Mustache template engine implemented in Cangjie.
 
 ## Resources

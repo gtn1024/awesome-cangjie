@@ -81,6 +81,7 @@
 - [mqtt4cj](https://gitcode.com/Cangjie-TPC/mqtt4cj) - MQTT 消息队列遥测传输协议库。
 - [s3-sdk](https://gitcode.com/Cangjie-TPC/s3-sdk) - AWS S3 客户端 SDK 实现，适用于仓颉。
 - [gateway-cj](https://gitcode.com/Cangjie-SIG/gateway-cj) - 基于仓颉语言实现的微服务网关。
+- [nacos](https://gitcode.com/soulsoft/nacos) - Nacos 仓颉语言 SDK，实现了服务注册与注销、服务发现与健康实例查询、订阅变更、UDP 实时推送、本地两级缓存与安全认证等核心功能。
 
 ### eBPF
 
@@ -164,7 +165,7 @@
 - [spire](https://gitcode.com/soulsoft/spire) - Spire (天擎) 一个基于仓颉语言开发、借鉴 ASP.NET Core 设计哲学的现代化 Web 框架。我们与仓颉官方团队共同研发，致力于打造轻量级、高性能、可扩展的应用开发体验。
 - [tea](https://gitcode.com/yishengTH/tea) - 轻量级、函数式、高效的 HTTP Web 框架。
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - 轻量级 Http 服务框架。
-- [fountain](https://gitcode.com/Cangjie-SIG/fountain) - 一个用于服务器应用开发的综合工具库。
+- [fountain](https://gitcode.com/Cangjie-TPC/fountain) - 一个用于服务器应用开发的综合工具库。
 - [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) - 基于仓颉实现的 Mustache 模板引擎。
 
 ## Resources

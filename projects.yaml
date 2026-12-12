@@ -468,6 +468,18 @@ projects:
       en: Microservice gateway implemented in Cangjie.
     tags: [gateway, microservices, api-gateway]
 
+  - id: nacos
+    name:
+      zh: nacos
+      en: nacos
+    category: distributed
+    repository: https://gitcode.com/soulsoft/nacos
+    package: soulsoft::nacos
+    description:
+      zh: Nacos 仓颉语言 SDK，实现了服务注册与注销、服务发现与健康实例查询、订阅变更、UDP 实时推送、本地两级缓存与安全认证等核心功能。
+      en: Nacos SDK for Cangjie implementing core service registration and discovery features, including instance registration/deregistration, health-based discovery, change subscription, UDP real-time push, two-level local caching, and authentication.
+    tags: [nacos, microservices, service-discovery, distributed]
+
   - id: cangjie_libbpf
     name:
       zh: cangjie_libbpf
@@ -918,7 +930,7 @@ projects:
       zh: fountain
       en: fountain
     category: web
-    repository: https://gitcode.com/Cangjie-SIG/fountain
+    repository: https://gitcode.com/Cangjie-TPC/fountain
     description:
       zh: 一个用于服务器应用开发的综合工具库。
       en: A comprehensive toolkit for server application development.
