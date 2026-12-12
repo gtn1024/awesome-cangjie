@@ -7,12 +7,17 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 
 const yamlPath = path.join(__dirname, '../projects.yaml')
-const jsonPath = path.join(__dirname, '../public/data/projects.json')
+const jsonPaths = [
+  path.join(__dirname, '../public/data/projects.json'),
+  path.join(__dirname, '../src/data/projects.json'),
+]
 
 // 确保目录存在
-const outputDir = path.dirname(jsonPath)
-if (!fs.existsSync(outputDir)) {
-  fs.mkdirSync(outputDir, { recursive: true })
+for (const jsonPath of jsonPaths) {
+  const outputDir = path.dirname(jsonPath)
+  if (!fs.existsSync(outputDir)) {
+    fs.mkdirSync(outputDir, { recursive: true })
+  }
 }
 
 try {
@@ -40,7 +45,10 @@ try {
   }
 
   // 写入 JSON 文件
-  fs.writeFileSync(jsonPath, JSON.stringify(data, null, 2), 'utf8')
+  const jsonContent = JSON.stringify(data, null, 2)
+  for (const jsonPath of jsonPaths) {
+    fs.writeFileSync(jsonPath, jsonContent, 'utf8')
+  }
 }
 catch (error) {
   console.error('转换失败:', error)

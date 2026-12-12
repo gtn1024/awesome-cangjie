@@ -1,5 +1,6 @@
 import type { ProjectsData } from '../types/project'
 import { ref } from 'vue'
+import projectsDataUrl from '../data/projects.json?url'
 
 const data = ref<ProjectsData>({ categories: [], projects: [] })
 const loaded = ref(false)
@@ -19,7 +20,7 @@ export async function loadProjectsData(): Promise<void> {
 
   inflight = (async () => {
     try {
-      const response = await fetch('/data/projects.json')
+      const response = await fetch(projectsDataUrl)
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`)
       }
