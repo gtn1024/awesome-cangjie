@@ -6,6 +6,23 @@ import Busuanzi from './components/Busuanzi.vue'
 const isDark = ref(false)
 const locale = ref<'zh' | 'en'>('zh')
 
+const sisterSites = [
+  {
+    href: 'https://badge.awesomecangjie.com/',
+    labelZh: '包 Badge',
+    labelEn: 'Pkg Badges',
+    titleZh: '仓颉中心仓包 SVG badge 服务',
+    titleEn: 'SVG badge service for Cangjie packages',
+  },
+  {
+    href: 'https://competitive.awesomecangjie.com/',
+    labelZh: '竞赛题解',
+    labelEn: 'Competitive',
+    titleZh: '仓颉语言算法竞赛题解库',
+    titleEn: 'Competitive programming solutions in Cangjie',
+  },
+]
+
 function toggleDarkMode() {
   isDark.value = !isDark.value
   if (isDark.value) {
@@ -63,6 +80,21 @@ onMounted(() => {
 
           <nav class="flex items-center gap-1 sm:gap-2">
             <a
+              v-for="site in sisterSites"
+              :key="site.href"
+              :href="site.href"
+              target="_blank"
+              rel="noopener noreferrer"
+              :title="t(site.titleZh, site.titleEn)"
+              class="hidden md:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors"
+            >
+              <span>{{ t(site.labelZh, site.labelEn) }}</span>
+              <svg class="w-3 h-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </a>
+            <span class="hidden md:inline-block h-4 w-px bg-gray-200 dark:bg-dark-border mx-1" aria-hidden="true" />
+            <a
               href="https://github.com/gtn1024/awesome-cangjie" target="_blank" rel="noopener noreferrer"
               class="px-2.5 py-1.5 rounded-md text-sm text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 hover:bg-gray-100 dark:hover:bg-dark-surface transition-colors"
             >
@@ -107,7 +139,24 @@ onMounted(() => {
         <div class="max-w-2xl mx-auto text-center">
           <Busuanzi />
         </div>
-        <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-x-2 gap-y-1 text-sm text-gray-500 dark:text-gray-500">
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-gray-500 dark:text-gray-500">
+          <template v-for="(site, index) in sisterSites" :key="site.href">
+            <span v-if="index > 0" class="text-gray-300 dark:text-gray-700" aria-hidden="true">·</span>
+            <a
+              :href="site.href"
+              target="_blank"
+              rel="noopener noreferrer"
+              :title="t(site.titleZh, site.titleEn)"
+              class="inline-flex items-center gap-1 hover:text-gray-900 dark:hover:text-gray-100 transition-colors"
+            >
+              <span>{{ t(site.labelZh, site.labelEn) }}</span>
+              <svg class="w-3 h-3 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </template>
+        </div>
+        <div class="mt-3 flex flex-col sm:flex-row items-center justify-center gap-x-2 gap-y-1 text-sm text-gray-500 dark:text-gray-500">
           <span>{{ t('为仓颉社区维护', 'Maintained for the Cangjie community') }}</span>
           <span class="hidden sm:inline text-gray-300 dark:text-gray-700">·</span>
           <a href="https://github.com/gtn1024/awesome-cangjie" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline">

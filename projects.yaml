@@ -982,3 +982,14 @@ projects:
       zh: ZeroMQ (libzmq v4.3.5) 的仓颉绑定，静态链接，运行时零外部依赖，支持 REQ/REP、PUB/SUB、PUSH/PULL 等核心模式与内置代理。
       en: ZeroMQ (libzmq v4.3.5) bindings for Cangjie, static linking, zero external runtime dependencies, supporting core patterns like REQ/REP, PUB/SUB, PUSH/PULL and built-in proxy.
     tags: [zeromq, zmq, messaging, network, binding]
+
+  - id: cjpkg-badges
+    name:
+      zh: cjpkg-badges
+      en: cjpkg-badges
+    category: devtools
+    repository: https://github.com/gtn1024/cjpkg-badges
+    description:
+      zh: 仓颉中心仓包的 SVG badge 服务，输入包名即可生成可粘贴进 README 的版本、下载量、许可证等边缘缓存徽章。
+      en: Edge-cached SVG badge service for Cangjie central registry packages, generating README-ready badges for version, downloads, license, Cangjie version, and size.
+    tags: [badge, svg, cjpkg, readme]
