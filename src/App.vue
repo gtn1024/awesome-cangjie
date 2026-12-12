@@ -156,9 +156,7 @@ onMounted(() => {
             </a>
           </template>
         </div>
-        <div class="mt-3 flex flex-col sm:flex-row items-center justify-center gap-x-2 gap-y-1 text-sm text-gray-500 dark:text-gray-500">
-          <span>{{ t('为仓颉社区维护', 'Maintained for the Cangjie community') }}</span>
-          <span class="hidden sm:inline text-gray-300 dark:text-gray-700">·</span>
+        <div class="mt-3 flex items-center justify-center text-sm text-gray-500 dark:text-gray-500">
           <a href="https://github.com/gtn1024/awesome-cangjie" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline">
             {{ t('在 GitHub 上贡献', 'Contribute on GitHub') }}
           </a>
