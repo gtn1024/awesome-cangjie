@@ -11,7 +11,7 @@ const searchQuery = defineModel<string>()
     <input
       v-model="searchQuery"
       type="text"
-      :placeholder="placeholder || '搜索项目名称、描述或标签...'"
+      :placeholder="placeholder || '搜索项目…'"
       class="input pl-12 pr-4 py-3 text-lg"
     >
     <svg

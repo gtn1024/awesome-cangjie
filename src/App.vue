@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { onMounted, provide, ref } from 'vue'
 import { RouterLink, RouterView } from 'vue-router'
-import Busuanzi from './components/Busuanzi.vue'
 
 const isDark = ref(false)
 const locale = ref<'zh' | 'en'>('zh')
@@ -9,8 +8,8 @@ const locale = ref<'zh' | 'en'>('zh')
 const sisterSites = [
   {
     href: 'https://badge.awesomecangjie.com/',
-    labelZh: '包 Badge',
-    labelEn: 'Pkg Badges',
+    labelZh: '包徽章',
+    labelEn: 'Package Badges',
     titleZh: '仓颉中心仓包 SVG badge 服务',
     titleEn: 'SVG badge service for Cangjie packages',
   },
@@ -68,13 +67,8 @@ onMounted(() => {
         <div class="flex h-14 items-center justify-between">
           <RouterLink to="/" class="flex items-center gap-2.5 group">
             <img src="/cangjie-logo.svg" alt="" class="w-7 h-7 shrink-0">
-            <span class="flex flex-col leading-none">
-              <span class="text-[15px] font-semibold tracking-tight text-gray-900 dark:text-gray-100">
-                Awesome Cangjie
-              </span>
-              <span class="text-[11px] text-gray-500 dark:text-gray-500 mt-0.5">
-                {{ t('仓颉生态精选', 'Curated Cangjie ecosystem') }}
-              </span>
+            <span class="text-[15px] font-semibold tracking-tight text-gray-900 dark:text-gray-100">
+              Awesome Cangjie
             </span>
           </RouterLink>
 
@@ -136,10 +130,7 @@ onMounted(() => {
 
     <footer class="border-t border-gray-200 dark:border-dark-border">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10">
-        <div class="max-w-2xl mx-auto text-center">
-          <Busuanzi />
-        </div>
-        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-gray-500 dark:text-gray-500">
+        <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-gray-500 dark:text-gray-500">
           <template v-for="(site, index) in sisterSites" :key="site.href">
             <span v-if="index > 0" class="text-gray-300 dark:text-gray-700" aria-hidden="true">·</span>
             <a
@@ -158,7 +149,7 @@ onMounted(() => {
         </div>
         <div class="mt-3 flex items-center justify-center text-sm text-gray-500 dark:text-gray-500">
           <a href="https://github.com/gtn1024/awesome-cangjie" target="_blank" rel="noopener noreferrer" class="text-blue-600 dark:text-blue-400 hover:underline">
-            {{ t('在 GitHub 上贡献', 'Contribute on GitHub') }}
+            {{ t('参与贡献', 'Contribute') }}
           </a>
         </div>
       </div>

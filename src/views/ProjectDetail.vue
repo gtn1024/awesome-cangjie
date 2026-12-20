@@ -105,9 +105,6 @@ watchEffect(() => {
       <h1 class="text-xl font-semibold text-gray-900 dark:text-gray-100">
         {{ t('未找到该项目', 'Project not found') }}
       </h1>
-      <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">
-        {{ t('该项目可能已被移除，或链接中的 ID 不正确。', 'This project may have been removed or the ID in the URL is invalid.') }}
-      </p>
       <div class="mt-6">
         <RouterLink to="/" class="btn-primary">
           {{ t('返回全部项目', 'Back to all projects') }}

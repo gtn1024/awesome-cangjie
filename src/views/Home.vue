@@ -101,11 +101,8 @@ const totalProjects = computed(() => data.value.projects.length)
     <!-- Hero -->
     <section class="mb-10">
       <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-gray-900 dark:text-gray-50">
-        {{ t('探索仓颉生态系统', 'Explore the Cangjie ecosystem') }}
+        {{ t('探索仓颉生态', 'Explore the Cangjie ecosystem') }}
       </h2>
-      <p class="mt-3 text-base sm:text-lg text-gray-500 dark:text-gray-400 max-w-2xl">
-        {{ t('精选的仓颉框架、库和资源，帮你快速找到趁手的工具。', 'A curated index of Cangjie frameworks, libraries, and resources to speed up your work.') }}
-      </p>
       <p class="mt-4 text-sm text-gray-500 dark:text-gray-500">
         <span class="font-mono tabular-nums text-gray-900 dark:text-gray-100">{{ totalProjects }}</span>
         {{ t(' 个项目 · ', ' projects · ') }}
@@ -118,7 +115,7 @@ const totalProjects = computed(() => data.value.projects.length)
     <section class="mb-8 space-y-4">
       <SearchBar
         v-model="searchQuery"
-        :placeholder="t('搜索项目名称、描述或标签…', 'Search by name, description, or tag…')"
+        :placeholder="t('搜索项目…', 'Search projects…')"
       />
       <CategoryFilter
         v-model="selectedCategory"

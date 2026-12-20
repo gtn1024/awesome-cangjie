@@ -47,9 +47,9 @@ English | [中文](README.md)
 
 ### AI
 
-- [CangjieMagic](https://gitcode.com/Cangjie-TPC/CangjieMagic) - LLM Agent development framework built with Cangjie. Main features: Agent DSL, MCP protocol support, modular invocation, intelligent task planning.
+- [CangjieMagic](https://gitcode.com/Cangjie-TPC/CangjieMagic) - LLM agent framework with an agent DSL, MCP support, modular calls and task planning.
 - [CangChain](https://gitcode.com/Cangjie-TPC/CangChain) - Multi-agent collaboration framework based on Cangjie.
-- [cjh](https://atomgit.com/qq8864/cjh) - A terminal coding agent harness written from scratch in Cangjie: one static binary with zero dependencies, a TUI plus built-in web UI, tool execution with approvals, and a plugin trust chain.
+- [cjh](https://atomgit.com/qq8864/cjh) - Standalone coding agent with terminal and web interfaces, tool approvals and a plugin trust chain.
 - [Metis-agent](https://github.com/l3gi0nXXXX/Metis-agent) - A personal AI assistant written in Cangjie and built on magic-cli and CangjieMagic.
 - [mcp-cj](https://atomgit.com/ystyle/mcp-cj) - Build clients and servers for the Model Context Protocol (MCP).
 - [a2a-cj](https://atomgit.com/ystyle/a2a-cj) - Client and server implementations of the Agent2Agent protocol for communication between agents.
@@ -59,7 +59,7 @@ English | [中文](README.md)
 
 ### Collection
 
-- [deque4cj](https://gitcode.com/SIGCANGJIE/deque4cj) - deque4cj is an efficient double-ended queue library implemented in Cangjie, supporting flexible element insertion, deletion, and dynamic capacity management.
+- [deque4cj](https://gitcode.com/SIGCANGJIE/deque4cj) - Resizable deque with insertion and removal at both ends.
 - [cjgrapht](https://gitcode.com/Cangjie-SIG/cjgrapht) - Graph theory data structures and algorithms library, providing various graph structure implementations and common graph algorithms.
 - [f_bloom](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_bloom) - Use a Bloom filter to test whether an element may belong to a set.
 - [graph-cj](https://atomgit.com/ystyle/graph-cj) - Generic graph data structures and operations for Cangjie.
@@ -104,7 +104,7 @@ English | [中文](README.md)
 - [redis-sdk](https://gitcode.com/Cangjie-TPC/redis-sdk) - Redis client SDK implemented in Cangjie. Compatible with Jedis API. Supports RESP2 and RESP3 protocols.
 - [mysql_connector](https://gitcode.com/soulsoft/mysql) - A MySQL driver implementing Cangjie’s CDBC interface with prepared statements, transactions, TLS and connection pooling.
 - [sqlsharp](https://gitcode.com/soulsoft/sqlsharp) - An ORM inspired by C#'s ADO.NET + Dapper design.
-- [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) - Efficient and concise key-value storage library implemented in Cangjie, supporting fast data lookup, insertion, and deletion, with advanced features like sorted data retrieval, range scanning, and concurrent safety, suitable for high-performance data storage scenarios.
+- [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) - Thread-safe key-value store with ordered reads and range scans.
 - [f_store](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_store) - A key-value storage engine built on an LSM tree with a write-ahead log.
 - [Fountain Hydra](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_hydra) - A vector store backed by f_store, available as an embedded library or a JSON-RPC service.
 - [Fountain DBM](https://gitcode.com/Cangjie-TPC/fountain/tree/master/fdbm) - Database middleware and driver with shard routing, read/write splitting and pluggable ID generators.
@@ -127,7 +127,7 @@ English | [中文](README.md)
 - [mqtt4cj](https://gitcode.com/Cangjie-TPC/mqtt4cj) - MQTT message queue telemetry transport protocol library.
 - [s3-sdk](https://gitcode.com/Cangjie-TPC/s3-sdk) - AWS S3 client SDK implementation for Cangjie.
 - [gateway-cj](https://gitcode.com/Cangjie-SIG/gateway-cj) - Microservice gateway implemented in Cangjie.
-- [nacos](https://gitcode.com/soulsoft/nacos) - Nacos SDK for Cangjie implementing core service registration and discovery features, including instance registration/deregistration, health-based discovery, change subscription, UDP real-time push, two-level local caching, and authentication.
+- [nacos](https://gitcode.com/soulsoft/nacos) - Nacos SDK for service registration, discovery, healthy instance queries, UDP change notifications, caching and authentication.
 - [Fountain MQ](https://gitcode.com/Cangjie-TPC/fountain/tree/master/fmq) - A message queue server and client with a management tool and shared messaging APIs.
 - [amqp](https://gitcode.com/Cangjie-TPC/amqp) - An AMQP 0-9-1 client for communicating with message brokers.
 - [rocketmq4cj](https://gitcode.com/ZhaoJun-zfh/rocketmq4cj) - A Cangjie client for publishing and consuming Apache RocketMQ messages.
@@ -149,7 +149,7 @@ English | [中文](README.md)
 ### CLI Tools
 
 - [cjxe](https://github.com/gtn1024/cjxe) - Fast command-line argument parser for Cangjie.
-- [cli-cj](https://gitcode.com/Cangjie-SIG/cli-cj) - Command-line framework written in Cangjie, designed to simplify the creation of CLI interfaces. Provides a declarative way to define commands, subcommands, and parameters, automatically handling input parsing, help generation, and parameter validation.
+- [cli-cj](https://gitcode.com/Cangjie-SIG/cli-cj) - Declarative CLI framework with subcommands, argument parsing, validation and help generation.
 - [terminalcolor](https://gitcode.com/Cangjie-SIG/terminalcolor) - Intuitive terminal color library that's easy to use.
 - [ansies4cj](https://gitcode.com/Cangjie-SIG/ansies4cj) - ANSI escape sequence library, providing terminal colors, styles, cursor control, and screen operations.
 - [f_tui](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_tui) - A Unix terminal backend with key decoding, terminal size detection and incremental ANSI rendering.
@@ -164,10 +164,10 @@ English | [中文](README.md)
 - [derive_macros](https://gitcode.com/OpenCangjieCommunity/derive_macros) - Derive macros for Cangjie.
 - [cjbind](https://github.com/cjbind/cjbind) - Automatically generate FFI binding code from C libraries to Cangjie.
 - [J2CJ](https://gitcode.com/Cangjie-SIG/j2cj) - Java to Cangjie source code transformation tool based on AST conversion, compatible with Java ecosystem, simplifying code migration.
-- [CodeLattice](https://gitcode.com/aiulms/codelattice) - A local code-graph engine written in Rust that statically analyzes project structure, symbols, and call relations for Cangjie and 7 other languages, exposing impact analysis and change-review context via CLI, JSON, and MCP tools for AI coding assistants.
+- [CodeLattice](https://gitcode.com/aiulms/codelattice) - Local code graph engine for call and impact analysis across eight languages including Cangjie, with CLI, JSON and MCP support.
 - [f_jit](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_jit) - Compile a Cangjie dialect to bytecode and run it through an interpreter or a JIT compiler.
-- [cjreleaser](https://github.com/gtn1024/cjreleaser) - Automated release tool for Cangjie monorepo packages, supporting workspace member discovery, dependency topological sorting, pre-flight checks, dry-run and bundle-only modes.
-- [cjpkg-badges](https://github.com/gtn1024/cjpkg-badges) - Edge-cached SVG badge service for Cangjie central registry packages, generating README-ready badges for version, downloads, license, Cangjie version, and size.
+- [cjreleaser](https://github.com/gtn1024/cjreleaser) - Publishes monorepo packages in dependency order with preflight checks, dry runs and a bundle-only mode.
+- [cjpkg-badges](https://github.com/gtn1024/cjpkg-badges) - Generates version, download and license badges for Cangjie registry packages.
 - [embed-cj](https://atomgit.com/ystyle/embed-cj) - Cangjie macros for embedding text, binary files and entire directories in a program.
 - [cjvs](https://github.com/ystyle/cjvs) - Install and switch between Cangjie SDK versions on Linux, macOS and Windows.
 - [cjreg](https://github.com/ystyle/cjreg) - A private package registry for cjpm with a web console and support for multiple upstream proxies.
@@ -190,8 +190,8 @@ English | [中文](README.md)
 
 - [webview-sdk](https://gitcode.com/service/webview-sdk) - WebView bindings for Cangjie; develop desktop applications using any web technology.
 - [CJQT](https://gitcode.com/Cangjie-TPC/CJQT) - Qt binding library for Cangjie language.
-- [CJGUI](https://gitcode.com/aiulms/cjgui) - A self-drawn GUI framework for Cangjie where humans and AI work together — Cangjie components and layout, Metal scene composition, and public object/action APIs letting humans and external agents co-edit the same application state (preview, macOS first).
-- [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - A Tauri-like hybrid desktop framework for Cangjie — a statically compiled Cangjie backend plus a system WebView front end (WebView2 / WebKitGTK / ArkWeb), with a bidirectional IPC bridge, a capability allowlist model and a plugin system (14 official plugins); multi-megabyte binaries, verified on Windows, Linux and HarmonyOS PC. Scaffold with `npx cj-tauri create`.
+- [CJGUI](https://gitcode.com/aiulms/cjgui) - Metal-based GUI framework for shared editing of application state by people and AI agents. Developer preview for macOS first.
+- [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - Tauri-style desktop framework pairing a native Cangjie backend with the system WebView on Windows, Linux and HarmonyOS PCs.
 - [f_svg](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_svg) - Parse and render SVG documents in pure Cangjie with a typed DOM and CSS styling.
 - [CangjieSDL](https://github.com/SunriseSummer/CangjieSDL) - SDL bindings for Cangjie with window management, drawing primitives and partial redraws.
 - [CUI (CangjieGUI)](https://github.com/SunriseSummer/CangjieGUI) - A cross-platform declarative desktop GUI framework with custom-drawn widgets, state management and image rendering.
@@ -219,7 +219,7 @@ English | [中文](README.md)
 - [is_png_cj](https://gitcode.com/PermissionDog/is-png-cj) - Detect whether a file is a PNG image.
 - [soulsoft_extensions_objectpool](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_objectpool) - Reuse objects with configurable creation and return policies and automatic cleanup of disposable instances.
 - [snowflake4cj](https://github.com/gtn1024/snowflake4cj) - Snowflake algorithm implementation for Cangjie.
-- [cjic](https://github.com/gtn1024/cjic) - Dependency injection (DI) / IoC container library for Cangjie, supporting annotation-based injection (@Inject, @Named), module-based binding, singleton and named bindings.
+- [cjic](https://github.com/gtn1024/cjic) - Dependency injection container with annotation-based injection, modular bindings, singletons and named bindings.
 - [audio4cj](https://gitcode.com/yuan_1992/audio4cj) - Detect audio containers, decode to floating-point PCM and extract metadata tags.
 
 ### Networking
@@ -230,7 +230,7 @@ English | [中文](README.md)
 - [hyperion](https://gitcode.com/Cangjie-TPC/hyperion) - A TCP communication framework implemented in Cangjie, supporting custom encoders and IoFilters for handling message push and pop.
 - [feign4cj](https://gitcode.com/Cangjie-SIG/feign4cj) - Macro-based declarative HTTP client inspired by Feign, defining HTTP APIs through interfaces.
 - [f_email](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_email) - Send mail over SMTP, retrieve it over POP3 or IMAP, and parse and compose MIME messages.
-- [zmq4cj](https://github.com/gtn1024/zmq4cj) - ZeroMQ (libzmq v4.3.5) bindings for Cangjie, static linking, zero external runtime dependencies, supporting core patterns like REQ/REP, PUB/SUB, PUSH/PULL and built-in proxy.
+- [zmq4cj](https://github.com/gtn1024/zmq4cj) - Statically linked ZeroMQ 4.3.5 bindings with REQ/REP, PUB/SUB, PUSH/PULL and a built-in proxy.
 - [json-rpc](https://gitcode.com/ystyle/json-rpc) - A JSON-RPC 2.0 framework with adapters for multiple transports.
 - [tachyon](https://atomgit.com/ystyle/tachyon) - An HTTP/1.1 library inspired by fasthttp.
 - [selineDownload](https://gitcode.com/LiquidStudio/selineDownload) - A file download library with parallel transfers and resumable downloads.
@@ -256,7 +256,7 @@ English | [中文](README.md)
 ### Security
 
 - [soulsoft_formats_asn1](https://gitcode.com/soulsoft/asn1) - Read and write ASN.1 data using BER, CER or DER, with streaming output and support for nested structures.
-- [jwt4cj](https://gitcode.com/Cangjie-TPC/jwt4cj) - Generate and verify JSON Web Tokens, supporting payload validation, HMAC signing and verification, RSA signing and verification, and ECDSA signing and verification.
+- [jwt4cj](https://gitcode.com/Cangjie-TPC/jwt4cj) - JWT generation and validation with payload checks and HMAC, RSA and ECDSA signatures.
 - [md2_cj](https://gitcode.com/Cangjie-TPC/md2_cj) - Cangjie version of MD2 digest algorithm.
 - [f_jwt](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_jwt) - Create and verify JSON Web Tokens with a choice of signature algorithms.
 - [casbin4cj](https://gitcode.com/ZhaoJun-zfh/casbin4cj) - Define authorization policies using Casbin’s PERM model, access control lists and role-based access control.
@@ -264,7 +264,7 @@ English | [中文](README.md)
 ### Testing
 
 - [f_mockdb](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_mockdb) - Simulate a database driver and supply query results in tests.
-- [PodTest](https://github.com/gtn1024/podtest) - Containerized testing library for Cangjie inspired by Testcontainers, with Docker/Podman auto-detection, fluent builder API, multiple wait strategies and PostgreSQL/MySQL modules.
+- [PodTest](https://github.com/gtn1024/podtest) - Container testing library with Docker and Podman detection and modules for PostgreSQL and MySQL.
 - [bzcj4test](https://gitcode.com/baizesoft/bzcj4test) - Extend std.unittest with structured assertions, fixtures, snapshots and failure diagnostics.
 
 ### Text Processing
@@ -275,8 +275,8 @@ English | [中文](README.md)
 
 ### Web
 
-- [cjoy](https://gitcode.com/Cangjie-SIG/cjoy) - A high-performance, scalable, lightweight, and easy-to-use Cangjie web framework. RESTful, macro routing, JSON, middleware, parameter binding and validation, file upload/download, MCP...
-- [spire](https://gitcode.com/soulsoft/spire) - Spire is a modern web framework developed in Cangjie, inspired by ASP.NET Core design philosophy. Developed jointly with the Cangjie official team, dedicated to creating a lightweight, high-performance, scalable application development experience.
+- [cjoy](https://gitcode.com/Cangjie-SIG/cjoy) - Web framework with REST, macro routing, JSON, middleware, parameter binding and validation, file transfers and MCP.
+- [spire](https://gitcode.com/soulsoft/spire) - Web framework inspired by ASP.NET Core and co-developed with the Cangjie team.
 - [tea](https://gitcode.com/yishengTH/tea) - Lightweight, functional, efficient HTTP web framework.
 - [tang](https://github.com/ystyle/tang) - A high-performance web framework for Cangjie inspired by Fiber.
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - Lightweight HTTP service framework.

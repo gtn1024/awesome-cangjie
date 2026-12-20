@@ -278,8 +278,8 @@ projects:
     category: ai
     repository: https://gitcode.com/Cangjie-TPC/CangjieMagic
     description:
-      zh: LLM Agent 开发框架基于仓颉编程语言构建，主要特性包括：Agent DSL、支持MCP协议、支持模块化调用、支持智能任务规划。
-      en: 'LLM Agent development framework built with Cangjie. Main features: Agent DSL, MCP protocol support, modular invocation, intelligent task planning.'
+      zh: LLM 智能体框架，支持 Agent DSL、MCP、模块调用和任务规划。
+      en: LLM agent framework with an agent DSL, MCP support, modular calls and task planning.
     tags: [ai, agent, llp, mcp]
 
   - id: cangchain
@@ -300,8 +300,8 @@ projects:
     category: ai
     repository: https://atomgit.com/qq8864/cjh
     description:
-      zh: 用仓颉从零实现的终端编码代理（Coding Agent Harness）：静态单二进制零依赖，含 TUI 与内置 Web 界面、工具调用与审批、插件信任链。
-      en: 'A terminal coding agent harness written from scratch in Cangjie: one static binary with zero dependencies, a TUI plus built-in web UI, tool execution with approvals, and a plugin trust chain.'
+      zh: 单文件终端编码助手，提供终端和 Web 界面，支持工具审批与插件信任链。
+      en: Standalone coding agent with terminal and web interfaces, tool approvals and a plugin trust chain.
     tags: [ai, agent, coding-agent, cli]
 
   - id: deque4cj
@@ -311,8 +311,8 @@ projects:
     category: collection
     repository: https://gitcode.com/SIGCANGJIE/deque4cj
     description:
-      zh: deque4cj是一个用 Cangjie 语言实现的高效双端队列（Deque）库，支持灵活的元素插入、删除和动态容量管理。
-      en: deque4cj is an efficient double-ended queue library implemented in Cangjie, supporting flexible element insertion, deletion, and dynamic capacity management.
+      zh: 支持动态扩容和两端插入、删除的双端队列。
+      en: Resizable deque with insertion and removal at both ends.
     tags: [deque, data-structure, collection]
 
   - id: cangjie_toml
@@ -504,8 +504,8 @@ projects:
     category: database
     repository: https://gitcode.com/Cangjie-SIG/simplekv
     description:
-      zh: 用 Cangjie 语言实现的高效、简洁的键值存储库，支持快速的数据查找、插入、删除，并具备排序数据获取、范围扫描、并发安全等高级功能，适用于需要高性能数据存储的场景。
-      en: Efficient and concise key-value storage library implemented in Cangjie, supporting fast data lookup, insertion, and deletion, with advanced features like sorted data retrieval, range scanning, and concurrent safety, suitable for high-performance data storage scenarios.
+      zh: 并发安全的键值存储库，支持有序读取和范围扫描。
+      en: Thread-safe key-value store with ordered reads and range scans.
     tags: [kv, storage, database, embedded]
 
   - id: dapr-cangjie-sdk
@@ -560,8 +560,8 @@ projects:
     repository: https://gitcode.com/soulsoft/nacos
     package: soulsoft::nacos
     description:
-      zh: Nacos 仓颉语言 SDK，实现了服务注册与注销、服务发现与健康实例查询、订阅变更、UDP 实时推送、本地两级缓存与安全认证等核心功能。
-      en: Nacos SDK for Cangjie implementing core service registration and discovery features, including instance registration/deregistration, health-based discovery, change subscription, UDP real-time push, two-level local caching, and authentication.
+      zh: Nacos SDK，支持服务注册与发现、健康实例查询、变更订阅、UDP 推送、缓存和认证。
+      en: Nacos SDK for service registration, discovery, healthy instance queries, UDP change notifications, caching and authentication.
     tags: [nacos, microservices, service-discovery, distributed]
 
   - id: cangjie_libbpf
@@ -637,8 +637,8 @@ projects:
     category: gui
     repository: https://gitcode.com/aiulms/cjgui
     description:
-      zh: 面向人和 AI 共同工作的仓颉自绘 GUI 框架：仓颉组件与布局、Metal 场景合成、公开对象与授权动作 API 支持人机接续编辑同一份应用状态（开发预览，macOS 优先）。
-      en: A self-drawn GUI framework for Cangjie where humans and AI work together — Cangjie components and layout, Metal scene composition, and public object/action APIs letting humans and external agents co-edit the same application state (preview, macOS first).
+      zh: 基于 Metal 的自绘 GUI 框架，支持人与 AI 协作编辑应用状态（开发预览，优先支持 macOS）。
+      en: Metal-based GUI framework for shared editing of application state by people and AI agents. Developer preview for macOS first.
     tags: [gui, metal, desktop, human-ai-collaboration, self-drawn]
 
   - id: cj-tauri
@@ -648,8 +648,8 @@ projects:
     category: gui
     repository: https://atomgit.com/qq8864/cj-tauri
     description:
-      zh: 用仓颉写桌面应用的类 Tauri 混合框架：后端静态编译 + 系统 WebView（WebView2 / WebKitGTK / ArkWeb）前端，含 IPC 双向桥、能力白名单与插件体系（14 个官方插件），产物几 MB 级，Windows / Linux / 鸿蒙 PC 均已实机跑通，可 `npx cj-tauri create` 起工程。
-      en: A Tauri-like hybrid desktop framework for Cangjie — a statically compiled Cangjie backend plus a system WebView front end (WebView2 / WebKitGTK / ArkWeb), with a bidirectional IPC bridge, a capability allowlist model and a plugin system (14 official plugins); multi-megabyte binaries, verified on Windows, Linux and HarmonyOS PC. Scaffold with `npx cj-tauri create`.
+      zh: 类 Tauri 桌面框架，结合仓颉后端和系统 WebView，支持 Windows、Linux 和鸿蒙 PC。
+      en: Tauri-style desktop framework pairing a native Cangjie backend with the system WebView on Windows, Linux and HarmonyOS PCs.
     tags: [tauri, webview, desktop, ipc, plugin-system, cross-platform, harmonyos]
 
   - id: louke
@@ -750,8 +750,8 @@ projects:
     category: cli
     repository: https://gitcode.com/Cangjie-SIG/cli-cj
     description:
-      zh: 使用仓颉语言编写的命令行框架，旨在简化命令行界面 (CLI) 的创建过程。提供声明式的方式来定义命令、子命令和参数，自动处理输入解析、帮助信息生成和参数验证。
-      en: Command-line framework written in Cangjie, designed to simplify the creation of CLI interfaces. Provides a declarative way to define commands, subcommands, and parameters, automatically handling input parsing, help generation, and parameter validation.
+      zh: 声明式命令行框架，支持子命令、参数解析、验证和帮助信息生成。
+      en: Declarative CLI framework with subcommands, argument parsing, validation and help generation.
     tags: [cli, framework, parser, argparse]
 
   - id: soulsoft-extensions-injection
@@ -873,8 +873,8 @@ projects:
     category: devtools
     repository: https://gitcode.com/aiulms/codelattice
     description:
-      zh: 用 Rust 编写的本地代码图谱引擎，静态分析仓颉等 8 种语言的项目结构、符号与调用关系，提供影响面分析与变更审查上下文，可通过 CLI、JSON 与 MCP 工具供 AI 编程助手使用。
-      en: A local code-graph engine written in Rust that statically analyzes project structure, symbols, and call relations for Cangjie and 7 other languages, exposing impact analysis and change-review context via CLI, JSON, and MCP tools for AI coding assistants.
+      zh: 本地代码图谱引擎，分析仓颉等 8 种语言的调用关系和变更影响，支持 CLI、JSON 和 MCP。
+      en: Local code graph engine for call and impact analysis across eight languages including Cangjie, with CLI, JSON and MCP support.
     tags: [static-analysis, code-graph, mcp, ai]
 
   - id: zip4cj
@@ -1008,8 +1008,8 @@ projects:
     category: security
     repository: https://gitcode.com/Cangjie-TPC/jwt4cj
     description:
-      zh: 生成和验证 JSON Web Tokens，支持 Payload 验证、HMAC 算法签名和验证、RSA 算法签名和验证，以及 ECDSA 算法签名和验证。
-      en: Generate and verify JSON Web Tokens, supporting payload validation, HMAC signing and verification, RSA signing and verification, and ECDSA signing and verification.
+      zh: 生成和验证 JWT，支持载荷校验及 HMAC、RSA、ECDSA 签名。
+      en: JWT generation and validation with payload checks and HMAC, RSA and ECDSA signatures.
     tags: [jwt, auth, security]
 
   - id: md2_cj
@@ -1031,8 +1031,8 @@ projects:
     repository: https://gitcode.com/Cangjie-SIG/cjoy
     package: cjoy
     description:
-      zh: 一个高性能、可扩展、轻量、省心的仓颉 Web 框架。Rest，宏路由，Json，中间件，参数绑定与校验，文件上传下载，MCP...
-      en: A high-performance, scalable, lightweight, and easy-to-use Cangjie web framework. RESTful, macro routing, JSON, middleware, parameter binding and validation, file upload/download, MCP...
+      zh: Web 框架，支持 REST、宏路由、JSON、中间件、参数绑定与校验、文件传输和 MCP。
+      en: Web framework with REST, macro routing, JSON, middleware, parameter binding and validation, file transfers and MCP.
     tags: [web, framework, rest]
 
   - id: spire
@@ -1055,8 +1055,8 @@ projects:
       - soulsoft_web_authentication_cookies
       - soulsoft_web_authorization
     description:
-      zh: Spire (天擎) 一个基于仓颉语言开发、借鉴 ASP.NET Core 设计哲学的现代化 Web 框架。我们与仓颉官方团队共同研发，致力于打造轻量级、高性能、可扩展的应用开发体验。
-      en: Spire is a modern web framework developed in Cangjie, inspired by ASP.NET Core design philosophy. Developed jointly with the Cangjie official team, dedicated to creating a lightweight, high-performance, scalable application development experience.
+      zh: 借鉴 ASP.NET Core 设计的仓颉 Web 框架，与仓颉官方团队共同研发。
+      en: Web framework inspired by ASP.NET Core and co-developed with the Cangjie team.
     tags: [web, framework, asp.net]
 
   - id: tea
@@ -1364,8 +1364,8 @@ projects:
     category: devtools
     repository: https://github.com/gtn1024/cjreleaser
     description:
-      zh: 仓颉 monorepo 包自动化发布工具，支持工作区成员发现、依赖拓扑排序、预检、dry-run 与 bundle-only 模式。
-      en: Automated release tool for Cangjie monorepo packages, supporting workspace member discovery, dependency topological sorting, pre-flight checks, dry-run and bundle-only modes.
+      zh: 按依赖顺序自动发布 monorepo 中的包，支持预检、模拟发布和仅打包模式。
+      en: Publishes monorepo packages in dependency order with preflight checks, dry runs and a bundle-only mode.
     tags: [release, publish, monorepo, ci]
 
   - id: podtest
@@ -1379,8 +1379,8 @@ projects:
       - podtest_mysql
       - podtest_postgresql
     description:
-      zh: 仓颉的容器化测试库，灵感来自 Testcontainers，支持 Docker/Podman 自动检测、流式构建器 API、多种等待策略与 PostgreSQL/MySQL 模块。
-      en: Containerized testing library for Cangjie inspired by Testcontainers, with Docker/Podman auto-detection, fluent builder API, multiple wait strategies and PostgreSQL/MySQL modules.
+      zh: 容器化测试库，自动检测 Docker 和 Podman，提供 PostgreSQL 和 MySQL 模块。
+      en: Container testing library with Docker and Podman detection and modules for PostgreSQL and MySQL.
     tags: [testing, testcontainers, docker, podman]
 
   - id: cjic
@@ -1390,8 +1390,8 @@ projects:
     category: misc
     repository: https://github.com/gtn1024/cjic
     description:
-      zh: 仓颉的依赖注入（DI）/ IoC 容器库，支持基于注解的注入（@Inject、@Named）、模块化绑定、单例与命名绑定。
-      en: Dependency injection (DI) / IoC container library for Cangjie, supporting annotation-based injection (@Inject, @Named), module-based binding, singleton and named bindings.
+      zh: 依赖注入容器，支持注解注入、模块化绑定、单例和命名绑定。
+      en: Dependency injection container with annotation-based injection, modular bindings, singletons and named bindings.
     tags: [di, ioc, dependency-injection, container]
 
   - id: termcolor
@@ -1414,8 +1414,8 @@ projects:
     repository: https://github.com/gtn1024/zmq4cj
     package: zmq
     description:
-      zh: ZeroMQ (libzmq v4.3.5) 的仓颉绑定，静态链接，运行时零外部依赖，支持 REQ/REP、PUB/SUB、PUSH/PULL 等核心模式与内置代理。
-      en: ZeroMQ (libzmq v4.3.5) bindings for Cangjie, static linking, zero external runtime dependencies, supporting core patterns like REQ/REP, PUB/SUB, PUSH/PULL and built-in proxy.
+      zh: 静态链接的 ZeroMQ 4.3.5 绑定，支持请求应答、发布订阅、推拉模式和内置代理。
+      en: Statically linked ZeroMQ 4.3.5 bindings with REQ/REP, PUB/SUB, PUSH/PULL and a built-in proxy.
     tags: [zeromq, zmq, messaging, network, binding]
 
   - id: cjpkg-badges
@@ -1425,8 +1425,8 @@ projects:
     category: devtools
     repository: https://github.com/gtn1024/cjpkg-badges
     description:
-      zh: 仓颉中心仓包的 SVG badge 服务，输入包名即可生成可粘贴进 README 的版本、下载量、许可证等边缘缓存徽章。
-      en: Edge-cached SVG badge service for Cangjie central registry packages, generating README-ready badges for version, downloads, license, Cangjie version, and size.
+      zh: 为仓颉中心仓包生成版本、下载量和许可证等徽章。
+      en: Generates version, download and license badges for Cangjie registry packages.
     tags: [badge, svg, cjpkg, readme]
 
   - id: sqlite-driver
