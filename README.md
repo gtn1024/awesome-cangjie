@@ -61,6 +61,7 @@
 
 - [deque4cj](https://gitcode.com/SIGCANGJIE/deque4cj) - deque4cj是一个用 Cangjie 语言实现的高效双端队列（Deque）库，支持灵活的元素插入、删除和动态容量管理。
 - [cjgrapht](https://gitcode.com/Cangjie-SIG/cjgrapht) - 图论数据结构和算法库，提供多种图结构实现及常用图算法。
+- [f_bloom](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_bloom) - 用布隆过滤器判断元素是否可能存在于集合中。
 - [graph-cj](https://atomgit.com/ystyle/graph-cj) - 用泛型表示和操作图数据结构。
 - [sortedcontainers4cj](https://gitcode.com/cj-awesome/sortedcontainers4cj) - 移植自 Python Sorted Containers 的有序容器库。
 - [priorityqueue4cj](https://atomgit.com/hebowen/priorityqueue4cj) - 支持在元素入队后动态调整优先级的队列。
@@ -68,12 +69,15 @@
 ### 压缩工具
 
 - [zip4cj](https://gitcode.com/Cangjie-TPC/zip4cj) - 用于创建和解压 ZIP 压缩格式的库。
+- [f_zip](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_zip) - 读写 ZIP 和 ZIP64 归档，支持流式写入和 Deflate 压缩。
 - [zlib4cj](https://gitcode.com/Cangjie-TPC/zlib4cj) - 压缩和解压 zlib、DEFLATE 和 gzip 格式的数据。
 - [tar-cj](https://gitcode.com/ystyle/tar-cj) - 移植自 Go archive/tar 的 TAR 归档读写库。
 - [zip-cj](https://atomgit.com/ystyle/zip-cj) - 读写 ZIP 和 ZIP64 归档，支持 Store 和 Deflate 两种方式。
 
 ### 并发编程
 
+- [f_rx](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_rx) - 用可观察序列和观察者构建响应式数据流。
+- [f_concurrent](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_concurrent) - 提供并发集合、限流和负载均衡算法。
 - [cactor](https://gitcode.com/Cangjie-SIG/cactor) - 用 Actor 模型构建消息驱动的并发应用。
 - [pool4cj](https://gitcode.com/ZhaoJun-zfh/pool4cj) - 用协程池管理并发任务的执行。
 
@@ -90,6 +94,7 @@
 - [xmlstream](https://gitcode.com/Cangjie-TPC/xml_stream) - XML 序列化反序列化库，提供与 XML 操作相关的 STAX 风格接口，符合 XML 1.0 规范，并支持命名空间。
 - [xml-ffi](https://gitcode.com/Cangjie-TPC/xml-ffi) - XML 格式解析库，支持 XML DOM 和 XML SAX 解析模式。
 - [yaml4cj](https://gitcode.com/Cangjie-TPC/yaml4cj) - 快速可靠地解析和生成 YAML 数据，支持 YAML 1.1 和 1.2 的大部分内容。
+- [f_xml](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_xml) - 解析和生成 XML 1.0 文档，支持流式事件与 DOM 树两种处理方式。
 - [gjson-cj](https://atomgit.com/ystyle/gjson-cj) - 通过路径表达式查询和提取 JSON 数据。
 
 ### 数据库
@@ -100,6 +105,9 @@
 - [mysql_connector](https://gitcode.com/soulsoft/mysql) - 基于仓颉 CDBC 接口的 MySQL 驱动，支持预处理语句、事务、TLS 和连接池。
 - [sqlsharp](https://gitcode.com/soulsoft/sqlsharp) - 一款灵感来自 C# 的 ADO.NET + Dapper 设计的 ORM。
 - [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) - 用 Cangjie 语言实现的高效、简洁的键值存储库，支持快速的数据查找、插入、删除，并具备排序数据获取、范围扫描、并发安全等高级功能，适用于需要高性能数据存储的场景。
+- [f_store](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_store) - 基于 LSM 树的键值存储引擎，使用预写日志记录数据变更。
+- [Fountain Hydra](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_hydra) - 基于 f_store 的向量存储，可嵌入应用进程或作为 JSON-RPC 服务运行。
+- [Fountain DBM](https://gitcode.com/Cangjie-TPC/fountain/tree/master/fdbm) - 数据库中间件及配套驱动，支持分库路由、读写分离和自定义 ID 生成器。
 - [sqlite_driver](https://gitcode.com/ZhaoJun-zfh/sqlite-driver) - 实现 std.database.sql 接口的纯仓颉 SQLite 驱动。
 - [postgres_driver](https://gitcode.com/ZhaoJun-zfh/postgres-driver) - 实现 PostgreSQL v3 协议的纯仓颉驱动，兼容 openGauss。
 - [Refine](https://atomgit.com/ystyle/refine) - 通过宏在编译期检查查询条件并生成 SQL 和对象映射代码的 ORM。
@@ -120,6 +128,7 @@
 - [s3-sdk](https://gitcode.com/Cangjie-TPC/s3-sdk) - AWS S3 客户端 SDK 实现，适用于仓颉。
 - [gateway-cj](https://gitcode.com/Cangjie-SIG/gateway-cj) - 基于仓颉语言实现的微服务网关。
 - [nacos](https://gitcode.com/soulsoft/nacos) - Nacos 仓颉语言 SDK，实现了服务注册与注销、服务发现与健康实例查询、订阅变更、UDP 实时推送、本地两级缓存与安全认证等核心功能。
+- [Fountain MQ](https://gitcode.com/Cangjie-TPC/fountain/tree/master/fmq) - 消息队列服务端与客户端，提供队列管理工具和共享通信接口。
 - [amqp](https://gitcode.com/Cangjie-TPC/amqp) - 使用 AMQP 0-9-1 协议与消息代理通信的客户端。
 - [rocketmq4cj](https://gitcode.com/ZhaoJun-zfh/rocketmq4cj) - 用于收发 Apache RocketMQ 消息的仓颉客户端。
 - [grpc4cj](https://gitcode.com/ZhaoJun-zfh/grpc4cj) - 构建 gRPC 客户端和服务端，支持一元调用和流式通信。
@@ -127,6 +136,7 @@
 
 ### 文档处理
 
+- [f_excel](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_excel) - 流式读写 XLSX 工作簿，支持日期识别和合并单元格。
 - [xlsx4cj](https://gitcode.com/Cangjie-TPC/xlsx4cj) - 原生读写 Excel 工作簿，按 OOXML 标准处理 XLSX 文件。
 - [epub-cj](https://atomgit.com/ystyle/epub-cj) - 以流式方式生成 EPUB 电子书。
 - [bzcj4epub](https://gitcode.com/baizesoft/bzcj4epub) - 将 EPUB 电子书按章节拆分为 Markdown 文件的命令行工具。
@@ -142,6 +152,7 @@
 - [cli-cj](https://gitcode.com/Cangjie-SIG/cli-cj) - 使用仓颉语言编写的命令行框架，旨在简化命令行界面 (CLI) 的创建过程。提供声明式的方式来定义命令、子命令和参数，自动处理输入解析、帮助信息生成和参数验证。
 - [terminalcolor](https://gitcode.com/Cangjie-SIG/terminalcolor) - 符合直觉的终端颜色库，看一眼就会使用。
 - [ansies4cj](https://gitcode.com/Cangjie-SIG/ansies4cj) - ANSI 转义序列库，提供终端颜色、样式、光标控制和屏幕操作功能。
+- [f_tui](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_tui) - 面向 Unix 的终端后端，提供按键解码、终端尺寸检测和 ANSI 差分渲染。
 - [termcolor](https://github.com/gtn1024/termcolor) - 仓颉极简的终端 ANSI 颜色格式化库，零依赖，支持嵌套颜色组合与可禁用颜色。
 - [CJX](https://github.com/guyu-Shang/cjx) - 在命令行列出、添加和移除 cjpm 项目依赖，检查开发环境。
 - [cjprogress](https://atomgit.com/hebowen/cjprogress) - 自适应终端宽度的进度条，显示速率和预计剩余时间。
@@ -154,6 +165,7 @@
 - [cjbind](https://github.com/cjbind/cjbind) - 自动生成 C 库到仓颉的 FFI 绑定代码。
 - [J2CJ](https://gitcode.com/Cangjie-SIG/j2cj) - 基于 AST 转换的 Java 到 Cangjie 源码转换工具，兼容 Java 生态，简化代码迁移。
 - [CodeLattice](https://gitcode.com/aiulms/codelattice) - 用 Rust 编写的本地代码图谱引擎，静态分析仓颉等 8 种语言的项目结构、符号与调用关系，提供影响面分析与变更审查上下文，可通过 CLI、JSON 与 MCP 工具供 AI 编程助手使用。
+- [f_jit](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_jit) - 将仓颉方言编译为字节码，支持解释执行和即时编译。
 - [cjreleaser](https://github.com/gtn1024/cjreleaser) - 仓颉 monorepo 包自动化发布工具，支持工作区成员发现、依赖拓扑排序、预检、dry-run 与 bundle-only 模式。
 - [cjpkg-badges](https://github.com/gtn1024/cjpkg-badges) - 仓颉中心仓包的 SVG badge 服务，输入包名即可生成可粘贴进 README 的版本、下载量、许可证等边缘缓存徽章。
 - [embed-cj](https://atomgit.com/ystyle/embed-cj) - 用仓颉宏将文本、二进制文件或整个目录嵌入程序。
@@ -180,6 +192,7 @@
 - [CJQT](https://gitcode.com/Cangjie-TPC/CJQT) - 仓颉语言对 Qt 封装库。
 - [CJGUI](https://gitcode.com/aiulms/cjgui) - 面向人和 AI 共同工作的仓颉自绘 GUI 框架：仓颉组件与布局、Metal 场景合成、公开对象与授权动作 API 支持人机接续编辑同一份应用状态（开发预览，macOS 优先）。
 - [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - 用仓颉写桌面应用的类 Tauri 混合框架：后端静态编译 + 系统 WebView（WebView2 / WebKitGTK / ArkWeb）前端，含 IPC 双向桥、能力白名单与插件体系（14 个官方插件），产物几 MB 级，Windows / Linux / 鸿蒙 PC 均已实机跑通，可 `npx cj-tauri create` 起工程。
+- [f_svg](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_svg) - 用纯仓颉解析和渲染 SVG 文档，支持类型化 DOM 和 CSS 样式。
 - [CangjieSDL](https://github.com/SunriseSummer/CangjieSDL) - 封装 SDL 的仓颉图形与多媒体库，提供窗口管理、图形绘制和局部重绘。
 - [苍翠（CUI）](https://github.com/SunriseSummer/CangjieGUI) - 跨平台声明式桌面 GUI 框架，提供自绘组件、状态管理和图像渲染。
 - [cjform](https://github.com/Sunse666/cjform) - 基于 Win32 和 GDI+ 的 Windows 原生控件库，提供布局与主题系统。
@@ -216,6 +229,7 @@
 - [httpclient4cj](https://gitcode.com/Cangjie-TPC/httpclient4cj) - 高效的 HTTP 客户端。
 - [hyperion](https://gitcode.com/Cangjie-TPC/hyperion) - 一个用仓颉语言实现的 TCP 通信框架，支持添加自定义编码器和 IoFilter 以处理推送和弹出消息。
 - [feign4cj](https://gitcode.com/Cangjie-SIG/feign4cj) - 基于宏的声明式 HTTP 客户端，受 Feign 启发，通过接口定义 HTTP API。
+- [f_email](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_email) - 通过 SMTP 发送邮件，通过 POP3 或 IMAP 收取邮件，并解析和生成 MIME 消息。
 - [zmq4cj](https://github.com/gtn1024/zmq4cj) - ZeroMQ (libzmq v4.3.5) 的仓颉绑定，静态链接，运行时零外部依赖，支持 REQ/REP、PUB/SUB、PUSH/PULL 等核心模式与内置代理。
 - [json-rpc](https://gitcode.com/ystyle/json-rpc) - 实现 JSON-RPC 2.0 的通用框架，提供多种传输适配器。
 - [tachyon](https://atomgit.com/ystyle/tachyon) - 受 fasthttp 启发的 HTTP/1.1 网络库。
@@ -224,6 +238,7 @@
 
 ### 可观测性
 
+- [Fountain Probe](https://gitcode.com/Cangjie-TPC/fountain/tree/master/fprobe) - 通过节点代理采集主机和服务指标，集中展示多节点数据并发送告警。
 - [prometheus4cj](https://gitcode.com/ZhaoJun-zfh/prometheus4cj) - 在仓颉应用中采集并暴露 Prometheus 指标。
 - [OpenTelemetry4cj](https://gitcode.com/ZhaoJun-zfh/opentelemetry4cj) - 实现 OpenTelemetry 的追踪、指标和日志 SDK。
 
@@ -232,6 +247,7 @@
 - [matrix4cj](https://gitcode.com/Cangjie-TPC/matrix4cj) - 用于构建和操作稠密矩阵的线性代数库。
 - [stats4cj](https://gitcode.com/Chemxy/stats4cj) - 由仓颉实现的数学统计库。
 - [cjnum](https://gitcode.com/Cangjie-SIG/cjnum) - 仓颉数值计算库，提供数学函数、科学计算和数值分析功能。
+- [f_chart](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_chart) - 用 JSON 描述数据和样式，通过 f_svg 生成 SVG 图表。
 - [泼墨（PlotMore）](https://github.com/SunriseSummer/PlotMore) - 仓颉科学绘图库，支持交互式图表展示和图像导出。
 - [mapsdk](https://github.com/Celading/mapsdk) - 提供大地测量、地图瓦片、GeoHash 和 GeoJSON 工具。
 - [route](https://github.com/Celading/route) - 用 Dijkstra 和 A* 算法在有向加权图上搜索路径。
@@ -242,10 +258,12 @@
 - [soulsoft_formats_asn1](https://gitcode.com/soulsoft/asn1) - 按 BER、CER 和 DER 规则读写 ASN.1 数据，支持流式写入和嵌套结构。
 - [jwt4cj](https://gitcode.com/Cangjie-TPC/jwt4cj) - 生成和验证 JSON Web Tokens，支持 Payload 验证、HMAC 算法签名和验证、RSA 算法签名和验证，以及 ECDSA 算法签名和验证。
 - [md2_cj](https://gitcode.com/Cangjie-TPC/md2_cj) - 仓颉版 MD2 摘要算法。
+- [f_jwt](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_jwt) - 生成和验证 JSON Web Token，支持多种签名算法。
 - [casbin4cj](https://gitcode.com/ZhaoJun-zfh/casbin4cj) - 基于 Casbin 的 PERM 模型定义访问策略，支持 ACL 和角色权限控制。
 
 ### 测试
 
+- [f_mockdb](https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_mockdb) - 模拟数据库驱动，在测试中预设查询结果。
 - [PodTest](https://github.com/gtn1024/podtest) - 仓颉的容器化测试库，灵感来自 Testcontainers，支持 Docker/Podman 自动检测、流式构建器 API、多种等待策略与 PostgreSQL/MySQL 模块。
 - [bzcj4test](https://gitcode.com/baizesoft/bzcj4test) - 扩展 std.unittest，提供结构化断言、测试夹具、快照和失败诊断。
 
@@ -262,7 +280,7 @@
 - [tea](https://gitcode.com/yishengTH/tea) - 轻量级、函数式、高效的 HTTP Web 框架。
 - [tang](https://github.com/ystyle/tang) - 一个基于仓颉语言的高性能 Web 框架，受 Fiber 启发。
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - 轻量级 Http 服务框架。
-- [fountain](https://gitcode.com/Cangjie-TPC/fountain) - 一个用于服务器应用开发的综合工具库。
+- [fountain](https://gitcode.com/Cangjie-TPC/fountain) - 仓颉服务端应用框架，提供依赖注入、面向切面编程、MVC、ORM、远程调用和任务调度。
 - [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) - 基于仓颉实现的 Mustache 模板引擎。
 - [askama4cj](https://gitcode.com/qq275683555/askama4cj) - 提供类型安全的 Jinja 风格模板引擎。
 - [bzcj4fastapi](https://gitcode.com/baizesoft/bzcj4fastapi) - 根据函数签名生成路由，支持请求校验和依赖注入的 Web 框架。
