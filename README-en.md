@@ -13,9 +13,11 @@ English | [中文](README.md)
   - [AI](#ai)
   - [Collection](#collection)
   - [Compression](#compression)
+  - [Concurrency](#concurrency)
   - [Configuration](#configuration)
   - [Database](#database)
   - [Distributed Systems](#distributed-systems)
+  - [Document Processing](#document-processing)
   - [eBPF](#ebpf)
   - [CLI Tools](#cli-tools)
   - [Developer Tools](#developer-tools)
@@ -25,9 +27,11 @@ English | [中文](README.md)
   - [Logging](#logging)
   - [Miscellaneous](#miscellaneous)
   - [Networking](#networking)
+  - [Observability](#observability)
   - [Science and Data Analysis](#science-and-data-analysis)
   - [Security](#security)
   - [Testing](#testing)
+  - [Text Processing](#text-processing)
   - [Web](#web)
 - [Resources](#resources)
 
@@ -47,15 +51,31 @@ English | [中文](README.md)
 - [CangChain](https://gitcode.com/Cangjie-TPC/CangChain) - Multi-agent collaboration framework based on Cangjie.
 - [cjh](https://atomgit.com/qq8864/cjh) - A terminal coding agent harness written from scratch in Cangjie: one static binary with zero dependencies, a TUI plus built-in web UI, tool execution with approvals, and a plugin trust chain.
 - [Metis-agent](https://github.com/l3gi0nXXXX/Metis-agent) - A personal AI assistant written in Cangjie and built on magic-cli and CangjieMagic.
+- [mcp-cj](https://atomgit.com/ystyle/mcp-cj) - Build clients and servers for the Model Context Protocol (MCP).
+- [a2a-cj](https://atomgit.com/ystyle/a2a-cj) - Client and server implementations of the Agent2Agent protocol for communication between agents.
+- [acp-cj](https://atomgit.com/ystyle/acp-cj) - Connect code editors to coding agents using the Agent Client Protocol.
+- [atelier](https://atomgit.com/ystyle/atelier) - A pure Cangjie framework for coordinating model calls and tool execution in AI agents.
+- [llm-api](https://atomgit.com/ystyle/llm-api) - Call OpenAI-compatible services, Anthropic and Ollama through a shared REST client interface.
 
 ### Collection
 
 - [deque4cj](https://gitcode.com/SIGCANGJIE/deque4cj) - deque4cj is an efficient double-ended queue library implemented in Cangjie, supporting flexible element insertion, deletion, and dynamic capacity management.
 - [cjgrapht](https://gitcode.com/Cangjie-SIG/cjgrapht) - Graph theory data structures and algorithms library, providing various graph structure implementations and common graph algorithms.
+- [graph-cj](https://atomgit.com/ystyle/graph-cj) - Generic graph data structures and operations for Cangjie.
+- [sortedcontainers4cj](https://gitcode.com/cj-awesome/sortedcontainers4cj) - A port of Python’s Sorted Containers library for ordered collections.
+- [priorityqueue4cj](https://atomgit.com/hebowen/priorityqueue4cj) - A priority queue that allows priorities to change after insertion.
 
 ### Compression
 
 - [zip4cj](https://gitcode.com/Cangjie-TPC/zip4cj) - Library for creating and extracting ZIP compression format.
+- [zlib4cj](https://gitcode.com/Cangjie-TPC/zlib4cj) - Compress and decompress zlib, DEFLATE and gzip data.
+- [tar-cj](https://gitcode.com/ystyle/tar-cj) - Read and write TAR archives with a port of Go's archive/tar package.
+- [zip-cj](https://atomgit.com/ystyle/zip-cj) - Read and write ZIP and ZIP64 archives using Store or Deflate.
+
+### Concurrency
+
+- [cactor](https://gitcode.com/Cangjie-SIG/cactor) - Build message-driven concurrent applications with the actor model.
+- [pool4cj](https://gitcode.com/ZhaoJun-zfh/pool4cj) - Manage concurrent tasks with a pool of Cangjie coroutines.
 
 ### Configuration
 
@@ -67,6 +87,7 @@ English | [中文](README.md)
 - [xmlstream](https://gitcode.com/Cangjie-TPC/xml_stream) - XML serialization/deserialization library providing STAX-style interfaces for XML operations, compliant with XML 1.0 specification and supporting namespaces.
 - [xml-ffi](https://gitcode.com/Cangjie-TPC/xml-ffi) - XML format parsing library supporting both XML DOM and XML SAX parsing modes.
 - [yaml4cj](https://gitcode.com/Cangjie-TPC/yaml4cj) - Fast and reliable YAML parsing and generation, supporting most of YAML 1.1 and 1.2 specifications.
+- [gjson-cj](https://atomgit.com/ystyle/gjson-cj) - Query and extract JSON values using path expressions.
 
 ### Database
 
@@ -78,6 +99,15 @@ English | [中文](README.md)
 - [sqlite_driver](https://gitcode.com/ZhaoJun-zfh/sqlite-driver) - Pure Cangjie SQLite driver implementing the std.database.sql interface.
 - [postgres_driver](https://gitcode.com/ZhaoJun-zfh/postgres-driver) - Pure Cangjie driver for the PostgreSQL v3 protocol with openGauss support.
 - [Refine](https://atomgit.com/ystyle/refine) - An ORM that uses macros to check queries and generate SQL and object mappings at compile time.
+- [sqlserver-driver](https://gitcode.com/ZhaoJun-zfh/sqlserver-driver) - A native SQL Server driver implementing the std.database.sql interface.
+- [mysql-driver](https://gitcode.com/ZhaoJun-zfh/mysql-driver) - A pure Cangjie driver for MySQL and MariaDB using the standard SQL interface.
+- [badger-storm](https://atomgit.com/ystyle/badger-storm) - An embedded JSON document database with schema support, written in pure Cangjie.
+- [holt-cj](https://atomgit.com/ystyle/holt-cj) - An embedded graph database for storing nodes and relationships.
+- [tsdb-cj](https://atomgit.com/ystyle/tsdb-cj) - An embedded time series database built on badger-cj.
+- [cjdb](https://atomgit.com/hebowen/cjdb) - A transactional key-value store for embedded devices with power-loss protection.
+- [squawk](https://atomgit.com/ystyle/squawk) - Parse multiple SQL dialects, transform syntax trees and render them back to SQL.
+- [migrate](https://gitcode.com/ZhaoJun-zfh/migrate) - Discover versioned and repeatable SQL scripts, verify checksums and plan database migrations.
+- [elasticsearch4cj](https://gitcode.com/ZhaoJun-zfh/elasticsearch4cj) - An Elasticsearch client for Cangjie applications.
 
 ### Distributed Systems
 
@@ -86,6 +116,17 @@ English | [中文](README.md)
 - [s3-sdk](https://gitcode.com/Cangjie-TPC/s3-sdk) - AWS S3 client SDK implementation for Cangjie.
 - [gateway-cj](https://gitcode.com/Cangjie-SIG/gateway-cj) - Microservice gateway implemented in Cangjie.
 - [nacos](https://gitcode.com/soulsoft/nacos) - Nacos SDK for Cangjie implementing core service registration and discovery features, including instance registration/deregistration, health-based discovery, change subscription, UDP real-time push, two-level local caching, and authentication.
+- [amqp](https://gitcode.com/Cangjie-TPC/amqp) - An AMQP 0-9-1 client for communicating with message brokers.
+- [rocketmq4cj](https://gitcode.com/ZhaoJun-zfh/rocketmq4cj) - A Cangjie client for publishing and consuming Apache RocketMQ messages.
+- [grpc4cj](https://gitcode.com/ZhaoJun-zfh/grpc4cj) - Build gRPC clients and servers with unary and streaming calls.
+- [rpcx](https://atomgit.com/ystyle/rpcx) - A lightweight RPC framework for communication between microservices.
+
+### Document Processing
+
+- [xlsx4cj](https://gitcode.com/Cangjie-TPC/xlsx4cj) - Read and write Excel workbooks in the OOXML-based XLSX format using native Cangjie.
+- [epub-cj](https://atomgit.com/ystyle/epub-cj) - Stream content into EPUB e-books.
+- [bzcj4epub](https://gitcode.com/baizesoft/bzcj4epub) - A CLI that converts each chapter of an EPUB book into a separate Markdown file.
+- [Markit](https://gitcode.com/Cangjie-TPC/markit) - A session-based Markdown engine for incremental processing of streaming text.
 
 ### eBPF
 
@@ -99,6 +140,8 @@ English | [中文](README.md)
 - [ansies4cj](https://gitcode.com/Cangjie-SIG/ansies4cj) - ANSI escape sequence library, providing terminal colors, styles, cursor control, and screen operations.
 - [termcolor](https://github.com/gtn1024/termcolor) - The tiniest terminal output formatting library with ANSI colors for Cangjie, zero dependencies, supporting nested color composition and disableable colors.
 - [CJX](https://github.com/guyu-Shang/cjx) - A CLI for listing, adding and removing cjpm dependencies and checking the development environment.
+- [cjprogress](https://atomgit.com/hebowen/cjprogress) - Terminal progress bars that adapt to the available width and display throughput and estimated time remaining.
+- [click4cj](https://atomgit.com/cj-awesome/click4cj) - A toolkit for building composable command-line applications inspired by Click.
 
 ### Developer Tools
 
@@ -112,6 +155,13 @@ English | [中文](README.md)
 - [cjvs](https://github.com/ystyle/cjvs) - Install and switch between Cangjie SDK versions on Linux, macOS and Windows.
 - [cjreg](https://github.com/ystyle/cjreg) - A private package registry for cjpm with a web console and support for multiple upstream proxies.
 - [windows-cj](https://github.com/Zxilly/windows-cj) - Windows API bindings and code generators for Cangjie covering Win32, COM, WinRT and WinUI 3.
+- [cjdep](https://atomgit.com/ystyle/cjdep) - Analyze workspace, path and registry dependencies to determine package publication order.
+- [cjpm-ws](https://atomgit.com/ystyle/cjpm-ws) - Synchronize package versions and shared dependencies across a cjpm workspace.
+- [cjpm-task](https://atomgit.com/ystyle/cjpm-task) - Define and run project tasks using declarative configuration.
+- [CodeGraph-CJ](https://atomgit.com/ystyle/codegraph-cj) - Analyze Cangjie source code and build a graph of code relationships.
+- [xisp](https://atomgit.com/ystyle/xisp) - An embeddable Lisp interpreter with built-in functions and a module system.
+- [shx-cj](https://atomgit.com/ystyle/shx-cj) - Cross-platform scripting utilities for files, command execution and environment variables.
+- [notify4cj](https://gitcode.com/weixin_52517849/notify4cj) - Monitor file system changes with a Cangjie port of Rust’s notify library.
 
 ### Editor / IDE
 
@@ -127,16 +177,20 @@ English | [中文](README.md)
 - [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - A Tauri-like hybrid desktop framework for Cangjie — a statically compiled Cangjie backend plus a system WebView front end (WebView2 / WebKitGTK / ArkWeb), with a bidirectional IPC bridge, a capability allowlist model and a plugin system (14 official plugins); multi-megabyte binaries, verified on Windows, Linux and HarmonyOS PC. Scaffold with `npx cj-tauri create`.
 - [CangjieSDL](https://github.com/SunriseSummer/CangjieSDL) - SDL bindings for Cangjie with window management, drawing primitives and partial redraws.
 - [CUI (CangjieGUI)](https://github.com/SunriseSummer/CangjieGUI) - A cross-platform declarative desktop GUI framework with custom-drawn widgets, state management and image rendering.
+- [cjform](https://github.com/Sunse666/cjform) - Native Windows widgets with layout and theme support built on Win32 and GDI+.
+- [cangjieGUI4L](https://gitcode.com/zenghaifeng/cangjieGUI4L) - A declarative desktop UI framework for Linux with a Wayland backend.
 
 ### Job Scheduling
 
 - [louke](https://github.com/zhh2001/louke) - A lightweight cron job scheduler with cron expressions, predefined schedules, and runtime add/remove.
 - [quartz4cj](https://gitcode.com/Cangjie-TPC/quartz4cj) - Feature-rich open source job scheduling library.
+- [cron-cj](https://gitcode.com/ystyle/cron-cj) - A cron scheduler ported from robfig/cron.
 
 ### Logging
 
 - [log-cj](https://gitcode.com/Cangjie-TPC/log-cj) - Logging management framework.
 - [seq4cj](https://gitcode.com/PermissionDog/seq4cj) - Seq logging client implementation for Cangjie's standard library log.Logger.
+- [CJLog](https://gitcode.com/lanlingx/cjlog) - A configurable and extensible logging framework for Cangjie.
 
 ### Miscellaneous
 
@@ -146,6 +200,7 @@ English | [中文](README.md)
 - [is_png_cj](https://gitcode.com/PermissionDog/is-png-cj) - Detect whether a file is a PNG image.
 - [snowflake4cj](https://github.com/gtn1024/snowflake4cj) - Snowflake algorithm implementation for Cangjie.
 - [cjic](https://github.com/gtn1024/cjic) - Dependency injection (DI) / IoC container library for Cangjie, supporting annotation-based injection (@Inject, @Named), module-based binding, singleton and named bindings.
+- [audio4cj](https://gitcode.com/yuan_1992/audio4cj) - Detect audio containers, decode to floating-point PCM and extract metadata tags.
 
 ### Networking
 
@@ -154,6 +209,15 @@ English | [中文](README.md)
 - [hyperion](https://gitcode.com/Cangjie-TPC/hyperion) - A TCP communication framework implemented in Cangjie, supporting custom encoders and IoFilters for handling message push and pop.
 - [feign4cj](https://gitcode.com/Cangjie-SIG/feign4cj) - Macro-based declarative HTTP client inspired by Feign, defining HTTP APIs through interfaces.
 - [zmq4cj](https://github.com/gtn1024/zmq4cj) - ZeroMQ (libzmq v4.3.5) bindings for Cangjie, static linking, zero external runtime dependencies, supporting core patterns like REQ/REP, PUB/SUB, PUSH/PULL and built-in proxy.
+- [json-rpc](https://gitcode.com/ystyle/json-rpc) - A JSON-RPC 2.0 framework with adapters for multiple transports.
+- [tachyon](https://atomgit.com/ystyle/tachyon) - An HTTP/1.1 library inspired by fasthttp.
+- [selineDownload](https://gitcode.com/LiquidStudio/selineDownload) - A file download library with parallel transfers and resumable downloads.
+- [selineWebdav](https://gitcode.com/LiquidStudio/selineWebdav) - A WebDAV server library built on the Ignite HTTP framework.
+
+### Observability
+
+- [prometheus4cj](https://gitcode.com/ZhaoJun-zfh/prometheus4cj) - Instrument Cangjie applications and expose metrics for Prometheus.
+- [OpenTelemetry4cj](https://gitcode.com/ZhaoJun-zfh/opentelemetry4cj) - An OpenTelemetry SDK for tracing, metrics and logs.
 
 ### Science and Data Analysis
 
@@ -161,15 +225,26 @@ English | [中文](README.md)
 - [stats4cj](https://gitcode.com/Chemxy/stats4cj) - Mathematical statistics library implemented in Cangjie.
 - [cjnum](https://gitcode.com/Cangjie-SIG/cjnum) - Numerical computing library for Cangjie, providing mathematical functions, scientific computing, and numerical analysis capabilities.
 - [PlotMore](https://github.com/SunriseSummer/PlotMore) - A scientific plotting library for Cangjie with interactive charts and image export.
+- [mapsdk](https://github.com/Celading/mapsdk) - Geospatial utilities for geodesy, map tiles, GeoHash and GeoJSON.
+- [route](https://github.com/Celading/route) - Find paths in directed weighted graphs using Dijkstra’s algorithm and A*.
+- [suncalc4cj](https://atomgit.com/cj-awesome/suncalc4cj) - A pure Cangjie port of SunCalc for computing solar and lunar positions.
 
 ### Security
 
 - [jwt4cj](https://gitcode.com/Cangjie-TPC/jwt4cj) - Generate and verify JSON Web Tokens, supporting payload validation, HMAC signing and verification, RSA signing and verification, and ECDSA signing and verification.
 - [md2_cj](https://gitcode.com/Cangjie-TPC/md2_cj) - Cangjie version of MD2 digest algorithm.
+- [casbin4cj](https://gitcode.com/ZhaoJun-zfh/casbin4cj) - Define authorization policies using Casbin’s PERM model, access control lists and role-based access control.
 
 ### Testing
 
 - [PodTest](https://github.com/gtn1024/podtest) - Containerized testing library for Cangjie inspired by Testcontainers, with Docker/Podman auto-detection, fluent builder API, multiple wait strategies and PostgreSQL/MySQL modules.
+- [bzcj4test](https://gitcode.com/baizesoft/bzcj4test) - Extend std.unittest with structured assertions, fixtures, snapshots and failure diagnostics.
+
+### Text Processing
+
+- [pinyin4cj](https://gitcode.com/Cangjie-TPC/pinyin4cj) - Convert Chinese characters to pinyin with configurable output formatting.
+- [regex4cj](https://atomgit.com/xiaofengxi/regex4cj) - A port of the core Rust regex API with Unicode and byte pattern support.
+- [aho4cj](https://gitcode.com/qiaoshui/aho4cj) - Search text for multiple patterns at once using the Aho-Corasick algorithm.
 
 ### Web
 
@@ -180,6 +255,9 @@ English | [中文](README.md)
 - [easyapi](https://gitcode.com/OpenCangjieCommunity/easyapi) - Lightweight HTTP service framework.
 - [fountain](https://gitcode.com/Cangjie-TPC/fountain) - A comprehensive toolkit for server application development.
 - [mustache-cj](https://gitcode.com/Cangjie-SIG/mustache-cj) - Mustache template engine implemented in Cangjie.
+- [askama4cj](https://gitcode.com/qq275683555/askama4cj) - A type-safe template engine with Jinja-style syntax.
+- [bzcj4fastapi](https://gitcode.com/baizesoft/bzcj4fastapi) - A web framework with signature-based routing, request validation and dependency injection.
+- [jsoup4cj](https://gitcode.com/MakerStudio/jsoup4cj) - A port of the jsoup HTML parser for Cangjie.
 
 ## Resources
 

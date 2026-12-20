@@ -35,6 +35,15 @@ categories:
       zh: 压缩与归档工具
       en: Compression and archive tools
 
+  - id: concurrency
+    name:
+      zh: 并发编程
+      en: Concurrency
+    icon: 🔀
+    description:
+      zh: 协程池、消息传递与并发模型
+      en: Coroutine pools, messaging and concurrency models
+
   - id: configuration
     name:
       zh: 配置管理
@@ -61,6 +70,15 @@ categories:
     description:
       zh: 分布式系统与微服务
       en: Distributed systems and microservices
+
+  - id: documents
+    name:
+      zh: 文档处理
+      en: Document Processing
+    icon: 📄
+    description:
+      zh: 电子表格、电子书与 Markdown 文档处理
+      en: Spreadsheets, e-books and Markdown processing
 
   - id: ebpf
     name:
@@ -143,6 +161,15 @@ categories:
       zh: 网络编程相关
       en: Network programming related
 
+  - id: observability
+    name:
+      zh: 可观测性
+      en: Observability
+    icon: 📈
+    description:
+      zh: 应用指标与分布式追踪
+      en: Application metrics and distributed tracing
+
   - id: science
     name:
       zh: 科学计算
@@ -169,6 +196,15 @@ categories:
     description:
       zh: 测试框架与工具
       en: Testing frameworks and tools
+
+  - id: text
+    name:
+      zh: 文本处理
+      en: Text Processing
+    icon: 🔤
+    description:
+      zh: 文本搜索、匹配与转换
+      en: Text search, matching and conversion
 
   - id: web
     name:
@@ -1161,3 +1197,747 @@ projects:
       zh: 基于 magic-cli 和 CangjieMagic 构建的仓颉个人 AI 助手。
       en: A personal AI assistant written in Cangjie and built on magic-cli and CangjieMagic.
     tags: [ai, agent, assistant]
+
+  - id: xlsx4cj
+    name:
+      zh: xlsx4cj
+      en: xlsx4cj
+    category: documents
+    repository: https://gitcode.com/Cangjie-TPC/xlsx4cj
+    package: xlsx4cj
+    description:
+      zh: 原生读写 Excel 工作簿，按 OOXML 标准处理 XLSX 文件。
+      en: Read and write Excel workbooks in the OOXML-based XLSX format using native Cangjie.
+    tags: [excel, xlsx]
+
+  - id: epub-cj
+    name:
+      zh: epub-cj
+      en: epub-cj
+    category: documents
+    repository: https://atomgit.com/ystyle/epub-cj
+    package: epub
+    description:
+      zh: 以流式方式生成 EPUB 电子书。
+      en: Stream content into EPUB e-books.
+    tags: [epub, ebooks]
+
+  - id: bzcj4epub
+    name:
+      zh: bzcj4epub
+      en: bzcj4epub
+    category: documents
+    repository: https://gitcode.com/baizesoft/bzcj4epub
+    package: bzcj4epub
+    description:
+      zh: 将 EPUB 电子书按章节拆分为 Markdown 文件的命令行工具。
+      en: A CLI that converts each chapter of an EPUB book into a separate Markdown file.
+    tags: [epub, markdown, cli]
+
+  - id: markit
+    name:
+      zh: Markit
+      en: Markit
+    category: documents
+    repository: https://gitcode.com/Cangjie-TPC/markit
+    package: markit
+    description:
+      zh: 基于会话的 Markdown 引擎，可增量处理持续追加的文本。
+      en: A session-based Markdown engine for incremental processing of streaming text.
+    tags: [markdown, streaming]
+
+  - id: mcp-cj
+    name:
+      zh: mcp-cj
+      en: mcp-cj
+    category: ai
+    repository: https://atomgit.com/ystyle/mcp-cj
+    package: mcp
+    description:
+      zh: 实现模型上下文协议（MCP）的客户端和服务端框架。
+      en: Build clients and servers for the Model Context Protocol (MCP).
+    tags: [mcp, agent]
+
+  - id: a2a-cj
+    name:
+      zh: a2a-cj
+      en: a2a-cj
+    category: ai
+    repository: https://atomgit.com/ystyle/a2a-cj
+    package: a2a
+    description:
+      zh: 实现 Agent2Agent 协议，让不同智能体通过客户端和服务端通信。
+      en: Client and server implementations of the Agent2Agent protocol for communication between agents.
+    tags: [a2a, agent]
+
+  - id: acp-cj
+    name:
+      zh: acp-cj
+      en: acp-cj
+    category: ai
+    repository: https://atomgit.com/ystyle/acp-cj
+    package: acp
+    description:
+      zh: 通过 Agent Client Protocol 连接代码编辑器与编程智能体。
+      en: Connect code editors to coding agents using the Agent Client Protocol.
+    tags: [acp, editor, agent]
+
+  - id: atelier
+    name:
+      zh: atelier
+      en: atelier
+    category: ai
+    repository: https://atomgit.com/ystyle/atelier
+    package: atelier
+    description:
+      zh: 用纯仓颉构建智能体，管理模型调用和工具执行。
+      en: A pure Cangjie framework for coordinating model calls and tool execution in AI agents.
+    tags: [agent, tools]
+
+  - id: sqlserver-driver
+    name:
+      zh: sqlserver-driver
+      en: sqlserver-driver
+    category: database
+    repository: https://gitcode.com/ZhaoJun-zfh/sqlserver-driver
+    package: sqlserver_driver
+    description:
+      zh: 通过标准库的 std.database.sql 接口连接 SQL Server。
+      en: A native SQL Server driver implementing the std.database.sql interface.
+    tags: [sqlserver, driver]
+
+  - id: mysql-driver
+    name:
+      zh: mysql-driver
+      en: mysql-driver
+    category: database
+    repository: https://gitcode.com/ZhaoJun-zfh/mysql-driver
+    package: mysql_driver
+    description:
+      zh: 用纯仓颉实现 MySQL 和 MariaDB 协议，接入标准库 SQL 接口。
+      en: A pure Cangjie driver for MySQL and MariaDB using the standard SQL interface.
+    tags: [mysql, mariadb, driver]
+
+  - id: badger-storm
+    name:
+      zh: badger-storm
+      en: badger-storm
+    category: database
+    repository: https://atomgit.com/ystyle/badger-storm
+    package: bstorm
+    description:
+      zh: 纯仓颉实现的嵌入式 JSON 文档数据库，支持定义文档结构。
+      en: An embedded JSON document database with schema support, written in pure Cangjie.
+    tags: [json, embedded, nosql]
+
+  - id: holt-cj
+    name:
+      zh: holt-cj
+      en: holt-cj
+    category: database
+    repository: https://atomgit.com/ystyle/holt-cj
+    package: ystyle::holt
+    description:
+      zh: 在应用内嵌入图数据库，存储节点及其关系。
+      en: An embedded graph database for storing nodes and relationships.
+    tags: [graph, embedded]
+
+  - id: tsdb-cj
+    name:
+      zh: tsdb-cj
+      en: tsdb-cj
+    category: database
+    repository: https://atomgit.com/ystyle/tsdb-cj
+    package: tsdb
+    description:
+      zh: 基于 badger-cj 的嵌入式时序数据库。
+      en: An embedded time series database built on badger-cj.
+    tags: [timeseries, embedded]
+
+  - id: cjdb
+    name:
+      zh: cjdb
+      en: cjdb
+    category: database
+    repository: https://atomgit.com/hebowen/cjdb
+    package: cjdb
+    description:
+      zh: 面向嵌入式设备的键值存储引擎，支持事务和断电保护。
+      en: A transactional key-value store for embedded devices with power-loss protection.
+    tags: [embedded, key-value]
+
+  - id: squawk
+    name:
+      zh: squawk
+      en: squawk
+    category: database
+    repository: https://atomgit.com/ystyle/squawk
+    package: squawk
+    description:
+      zh: 解析多种 SQL 方言，分析、转换语法树并重新生成 SQL。
+      en: Parse multiple SQL dialects, transform syntax trees and render them back to SQL.
+    tags: [sql, parser, ast]
+
+  - id: migrate
+    name:
+      zh: migrate
+      en: migrate
+    category: database
+    repository: https://gitcode.com/ZhaoJun-zfh/migrate
+    package: migrate
+    description:
+      zh: 发现版本化和可重复执行的 SQL 脚本，校验内容并生成迁移计划。
+      en: Discover versioned and repeatable SQL scripts, verify checksums and plan database migrations.
+    tags: [sql, migrations]
+
+  - id: elasticsearch4cj
+    name:
+      zh: elasticsearch4cj
+      en: elasticsearch4cj
+    category: database
+    repository: https://gitcode.com/ZhaoJun-zfh/elasticsearch4cj
+    package: elasticsearch4cj
+    description:
+      zh: 在仓颉应用中访问 Elasticsearch 的客户端库。
+      en: An Elasticsearch client for Cangjie applications.
+    tags: [elasticsearch, search]
+
+  - id: amqp
+    name:
+      zh: amqp
+      en: amqp
+    category: distributed
+    repository: https://gitcode.com/Cangjie-TPC/amqp
+    package: amqp
+    description:
+      zh: 使用 AMQP 0-9-1 协议与消息代理通信的客户端。
+      en: An AMQP 0-9-1 client for communicating with message brokers.
+    tags: [amqp, messaging]
+
+  - id: rocketmq4cj
+    name:
+      zh: rocketmq4cj
+      en: rocketmq4cj
+    category: distributed
+    repository: https://gitcode.com/ZhaoJun-zfh/rocketmq4cj
+    package: rocketmq4cj
+    description:
+      zh: 用于收发 Apache RocketMQ 消息的仓颉客户端。
+      en: A Cangjie client for publishing and consuming Apache RocketMQ messages.
+    tags: [rocketmq, messaging]
+
+  - id: grpc4cj
+    name:
+      zh: grpc4cj
+      en: grpc4cj
+    category: distributed
+    repository: https://gitcode.com/ZhaoJun-zfh/grpc4cj
+    package: grpc4cj
+    description:
+      zh: 构建 gRPC 客户端和服务端，支持一元调用和流式通信。
+      en: Build gRPC clients and servers with unary and streaming calls.
+    tags: [grpc, rpc, streaming]
+
+  - id: rpcx
+    name:
+      zh: rpcx
+      en: rpcx
+    category: distributed
+    repository: https://atomgit.com/ystyle/rpcx
+    package: ystyle::rpcx
+    description:
+      zh: 面向微服务内部通信的轻量级 RPC 框架。
+      en: A lightweight RPC framework for communication between microservices.
+    tags: [rpc, microservices]
+
+  - id: json-rpc
+    name:
+      zh: json-rpc
+      en: json-rpc
+    category: networking
+    repository: https://gitcode.com/ystyle/json-rpc
+    package: ystyle::jsonrpc
+    description:
+      zh: 实现 JSON-RPC 2.0 的通用框架，提供多种传输适配器。
+      en: A JSON-RPC 2.0 framework with adapters for multiple transports.
+    tags: [json-rpc, rpc]
+
+  - id: tachyon
+    name:
+      zh: tachyon
+      en: tachyon
+    category: networking
+    repository: https://atomgit.com/ystyle/tachyon
+    package: ystyle::tachyon
+    description:
+      zh: 受 fasthttp 启发的 HTTP/1.1 网络库。
+      en: An HTTP/1.1 library inspired by fasthttp.
+    tags: [http, networking]
+
+  - id: selinedownload
+    name:
+      zh: selineDownload
+      en: selineDownload
+    category: networking
+    repository: https://gitcode.com/LiquidStudio/selineDownload
+    package: selineDownload
+    description:
+      zh: 支持多线程下载和断点续传的文件下载库。
+      en: A file download library with parallel transfers and resumable downloads.
+    tags: [download, http]
+
+  - id: selinewebdav
+    name:
+      zh: selineWebdav
+      en: selineWebdav
+    category: networking
+    repository: https://gitcode.com/LiquidStudio/selineWebdav
+    package: selineWebdav
+    description:
+      zh: 基于 Ignite HTTP 框架的 WebDAV 服务端库。
+      en: A WebDAV server library built on the Ignite HTTP framework.
+    tags: [webdav, http]
+
+  - id: zlib4cj
+    name:
+      zh: zlib4cj
+      en: zlib4cj
+    category: compression
+    repository: https://gitcode.com/Cangjie-TPC/zlib4cj
+    package: cangjie_tpc::zlib4cj
+    description:
+      zh: 压缩和解压 zlib、DEFLATE 和 gzip 格式的数据。
+      en: Compress and decompress zlib, DEFLATE and gzip data.
+    tags: [zlib, gzip, deflate]
+
+  - id: tar-cj
+    name:
+      zh: tar-cj
+      en: tar-cj
+    category: compression
+    repository: https://gitcode.com/ystyle/tar-cj
+    package: ystyle::tar
+    description:
+      zh: 移植自 Go archive/tar 的 TAR 归档读写库。
+      en: Read and write TAR archives with a port of Go's archive/tar package.
+    tags: [tar, archive]
+
+  - id: zip-cj
+    name:
+      zh: zip-cj
+      en: zip-cj
+    category: compression
+    repository: https://atomgit.com/ystyle/zip-cj
+    package: ystyle::zip
+    description:
+      zh: 读写 ZIP 和 ZIP64 归档，支持 Store 和 Deflate 两种方式。
+      en: Read and write ZIP and ZIP64 archives using Store or Deflate.
+    tags: [zip, archive]
+
+  - id: cjdep
+    name:
+      zh: cjdep
+      en: cjdep
+    category: devtools
+    repository: https://atomgit.com/ystyle/cjdep
+    package: ystyle::cjdep
+    description:
+      zh: 分析 cjpm 工作空间、本地路径和中心仓依赖，计算包发布顺序。
+      en: Analyze workspace, path and registry dependencies to determine package publication order.
+    tags: [cjpm, dependencies]
+
+  - id: cjpm-ws
+    name:
+      zh: cjpm-ws
+      en: cjpm-ws
+    category: devtools
+    repository: https://atomgit.com/ystyle/cjpm-ws
+    package: ystyle::cjpm_ws
+    description:
+      zh: 统一 cjpm 工作空间内各包的版本和共享依赖。
+      en: Synchronize package versions and shared dependencies across a cjpm workspace.
+    tags: [cjpm, workspace]
+
+  - id: cjpm-task
+    name:
+      zh: cjpm-task
+      en: cjpm-task
+    category: devtools
+    repository: https://atomgit.com/ystyle/cjpm-task
+    package: cjpm_task
+    description:
+      zh: 用声明式配置定义和运行仓颉项目任务。
+      en: Define and run project tasks using declarative configuration.
+    tags: [cjpm, automation]
+
+  - id: codegraph-cj
+    name:
+      zh: CodeGraph-CJ
+      en: CodeGraph-CJ
+    category: devtools
+    repository: https://atomgit.com/ystyle/codegraph-cj
+    package: codegraph
+    description:
+      zh: 分析仓颉源码并构建代码关系图。
+      en: Analyze Cangjie source code and build a graph of code relationships.
+    tags: [analysis, graph]
+
+  - id: xisp
+    name:
+      zh: xisp
+      en: xisp
+    category: devtools
+    repository: https://atomgit.com/ystyle/xisp
+    package: ystyle::xisp
+    description:
+      zh: 可嵌入仓颉应用的 Lisp 解释器，提供内建函数和模块系统。
+      en: An embeddable Lisp interpreter with built-in functions and a module system.
+    tags: [lisp, scripting]
+
+  - id: shx-cj
+    name:
+      zh: shx-cj
+      en: shx-cj
+    category: devtools
+    repository: https://atomgit.com/ystyle/shx-cj
+    package: ystyle::shx
+    description:
+      zh: 为跨平台脚本提供文件操作、命令执行和环境变量工具。
+      en: Cross-platform scripting utilities for files, command execution and environment variables.
+    tags: [shell, scripting]
+
+  - id: llm-api
+    name:
+      zh: llm-api
+      en: llm-api
+    category: ai
+    repository: https://atomgit.com/ystyle/llm-api
+    package: llm_api
+    description:
+      zh: 用统一接口调用 OpenAI 兼容服务、Anthropic 和 Ollama。
+      en: Call OpenAI-compatible services, Anthropic and Ollama through a shared REST client interface.
+    tags: [llm, api]
+
+  - id: bzcj4test
+    name:
+      zh: bzcj4test
+      en: bzcj4test
+    category: testing
+    repository: https://gitcode.com/baizesoft/bzcj4test
+    package: bzcj4test
+    description:
+      zh: 扩展 std.unittest，提供结构化断言、测试夹具、快照和失败诊断。
+      en: Extend std.unittest with structured assertions, fixtures, snapshots and failure diagnostics.
+    tags: [testing, snapshots]
+
+  - id: cjlog
+    name:
+      zh: CJLog
+      en: CJLog
+    category: logging
+    repository: https://gitcode.com/lanlingx/cjlog
+    package: cjlog
+    description:
+      zh: 支持自定义配置和扩展的仓颉日志框架。
+      en: A configurable and extensible logging framework for Cangjie.
+    tags: [logging, configuration]
+
+  - id: prometheus4cj
+    name:
+      zh: prometheus4cj
+      en: prometheus4cj
+    category: observability
+    repository: https://gitcode.com/ZhaoJun-zfh/prometheus4cj
+    package: prometheus4cj
+    description:
+      zh: 在仓颉应用中采集并暴露 Prometheus 指标。
+      en: Instrument Cangjie applications and expose metrics for Prometheus.
+    tags: [prometheus, metrics]
+
+  - id: opentelemetry4cj
+    name:
+      zh: OpenTelemetry4cj
+      en: OpenTelemetry4cj
+    category: observability
+    repository: https://gitcode.com/ZhaoJun-zfh/opentelemetry4cj
+    package: opentelemetry4cj_sdk
+    description:
+      zh: 实现 OpenTelemetry 的追踪、指标和日志 SDK。
+      en: An OpenTelemetry SDK for tracing, metrics and logs.
+    tags: [opentelemetry, tracing, metrics]
+
+  - id: cjform
+    name:
+      zh: cjform
+      en: cjform
+    category: gui
+    repository: https://github.com/Sunse666/cjform
+    package: cjform
+    description:
+      zh: 基于 Win32 和 GDI+ 的 Windows 原生控件库，提供布局与主题系统。
+      en: Native Windows widgets with layout and theme support built on Win32 and GDI+.
+    tags: [windows, gui]
+
+  - id: cangjiegui4l
+    name:
+      zh: cangjieGUI4L
+      en: cangjieGUI4L
+    category: gui
+    repository: https://gitcode.com/zenghaifeng/cangjieGUI4L
+    package: cangjieGUI4L
+    description:
+      zh: 使用 Wayland 后端的 Linux 声明式桌面界面框架。
+      en: A declarative desktop UI framework for Linux with a Wayland backend.
+    tags: [linux, wayland, gui]
+
+  - id: cjprogress
+    name:
+      zh: cjprogress
+      en: cjprogress
+    category: cli
+    repository: https://atomgit.com/hebowen/cjprogress
+    package: cjprogress
+    description:
+      zh: 自适应终端宽度的进度条，显示速率和预计剩余时间。
+      en: Terminal progress bars that adapt to the available width and display throughput and estimated time remaining.
+    tags: [terminal, progress]
+
+  - id: click4cj
+    name:
+      zh: click4cj
+      en: click4cj
+    category: cli
+    repository: https://atomgit.com/cj-awesome/click4cj
+    package: click4cj
+    description:
+      zh: 借鉴 Click 的可组合命令行应用开发工具包。
+      en: A toolkit for building composable command-line applications inspired by Click.
+    tags: [cli, commands]
+
+  - id: askama4cj
+    name:
+      zh: askama4cj
+      en: askama4cj
+    category: web
+    repository: https://gitcode.com/qq275683555/askama4cj
+    package: askama4cj
+    description:
+      zh: 提供类型安全的 Jinja 风格模板引擎。
+      en: A type-safe template engine with Jinja-style syntax.
+    tags: [templates, jinja]
+
+  - id: bzcj4fastapi
+    name:
+      zh: bzcj4fastapi
+      en: bzcj4fastapi
+    category: web
+    repository: https://gitcode.com/baizesoft/bzcj4fastapi
+    package: bzcj4fastapi
+    description:
+      zh: 根据函数签名生成路由，支持请求校验和依赖注入的 Web 框架。
+      en: A web framework with signature-based routing, request validation and dependency injection.
+    tags: [http, routing]
+
+  - id: jsoup4cj
+    name:
+      zh: jsoup4cj
+      en: jsoup4cj
+    category: web
+    repository: https://gitcode.com/MakerStudio/jsoup4cj
+    package: MakerStudio::jsoup4cj
+    description:
+      zh: 移植自 jsoup 的 HTML 解析库。
+      en: A port of the jsoup HTML parser for Cangjie.
+    tags: [html, parser]
+
+  - id: mapsdk
+    name:
+      zh: mapsdk
+      en: mapsdk
+    category: science
+    repository: https://github.com/Celading/mapsdk
+    package: mapsdk
+    description:
+      zh: 提供大地测量、地图瓦片、GeoHash 和 GeoJSON 工具。
+      en: Geospatial utilities for geodesy, map tiles, GeoHash and GeoJSON.
+    tags: [gis, maps, geojson]
+
+  - id: route
+    name:
+      zh: route
+      en: route
+    category: science
+    repository: https://github.com/Celading/route
+    package: route
+    description:
+      zh: 用 Dijkstra 和 A* 算法在有向加权图上搜索路径。
+      en: Find paths in directed weighted graphs using Dijkstra’s algorithm and A*.
+    tags: [graph, pathfinding]
+
+  - id: suncalc4cj
+    name:
+      zh: suncalc4cj
+      en: suncalc4cj
+    category: science
+    repository: https://atomgit.com/cj-awesome/suncalc4cj
+    package: suncalc4cj
+    description:
+      zh: 用纯仓颉实现 SunCalc 的太阳和月球位置计算。
+      en: A pure Cangjie port of SunCalc for computing solar and lunar positions.
+    tags: [astronomy, suncalc]
+
+  - id: graph-cj
+    name:
+      zh: graph-cj
+      en: graph-cj
+    category: collection
+    repository: https://atomgit.com/ystyle/graph-cj
+    package: graph
+    description:
+      zh: 用泛型表示和操作图数据结构。
+      en: Generic graph data structures and operations for Cangjie.
+    tags: [graph, collections]
+
+  - id: sortedcontainers4cj
+    name:
+      zh: sortedcontainers4cj
+      en: sortedcontainers4cj
+    category: collection
+    repository: https://gitcode.com/cj-awesome/sortedcontainers4cj
+    package: MakerStudio::sortedcontainers4cj
+    description:
+      zh: 移植自 Python Sorted Containers 的有序容器库。
+      en: A port of Python’s Sorted Containers library for ordered collections.
+    tags: [collections, sorting]
+
+  - id: priorityqueue4cj
+    name:
+      zh: priorityqueue4cj
+      en: priorityqueue4cj
+    category: collection
+    repository: https://atomgit.com/hebowen/priorityqueue4cj
+    package: prioqueue4cj
+    description:
+      zh: 支持在元素入队后动态调整优先级的队列。
+      en: A priority queue that allows priorities to change after insertion.
+    tags: [priority-queue, collections]
+
+  - id: cactor
+    name:
+      zh: cactor
+      en: cactor
+    category: concurrency
+    repository: https://gitcode.com/Cangjie-SIG/cactor
+    package: cactor
+    description:
+      zh: 用 Actor 模型构建消息驱动的并发应用。
+      en: Build message-driven concurrent applications with the actor model.
+    tags: [actor, messaging]
+
+  - id: pool4cj
+    name:
+      zh: pool4cj
+      en: pool4cj
+    category: concurrency
+    repository: https://gitcode.com/ZhaoJun-zfh/pool4cj
+    package: pool4cj
+    description:
+      zh: 用协程池管理并发任务的执行。
+      en: Manage concurrent tasks with a pool of Cangjie coroutines.
+    tags: [coroutines, pool]
+
+  - id: gjson-cj
+    name:
+      zh: gjson-cj
+      en: gjson-cj
+    category: configuration
+    repository: https://atomgit.com/ystyle/gjson-cj
+    package: gjson
+    description:
+      zh: 通过路径表达式查询和提取 JSON 数据。
+      en: Query and extract JSON values using path expressions.
+    tags: [json, query]
+
+  - id: casbin4cj
+    name:
+      zh: casbin4cj
+      en: casbin4cj
+    category: security
+    repository: https://gitcode.com/ZhaoJun-zfh/casbin4cj
+    package: casbin4cj
+    description:
+      zh: 基于 Casbin 的 PERM 模型定义访问策略，支持 ACL 和角色权限控制。
+      en: Define authorization policies using Casbin’s PERM model, access control lists and role-based access control.
+    tags: [authorization, rbac]
+
+  - id: cron-cj
+    name:
+      zh: cron-cj
+      en: cron-cj
+    category: job-scheduling
+    repository: https://gitcode.com/ystyle/cron-cj
+    package: cron
+    description:
+      zh: 从 robfig/cron 移植的定时任务调度器。
+      en: A cron scheduler ported from robfig/cron.
+    tags: [cron, scheduling]
+
+  - id: pinyin4cj
+    name:
+      zh: pinyin4cj
+      en: pinyin4cj
+    category: text
+    repository: https://gitcode.com/Cangjie-TPC/pinyin4cj
+    package: cangjie_tpc::pinyin4cj
+    description:
+      zh: 将汉字转换为拼音，支持自定义输出格式。
+      en: Convert Chinese characters to pinyin with configurable output formatting.
+    tags: [pinyin, chinese]
+
+  - id: regex4cj
+    name:
+      zh: regex4cj
+      en: regex4cj
+    category: text
+    repository: https://atomgit.com/xiaofengxi/regex4cj
+    package: opencj::regex4cj
+    description:
+      zh: 移植 Rust regex 的核心接口，支持 Unicode 和字节正则表达式。
+      en: A port of the core Rust regex API with Unicode and byte pattern support.
+    tags: [regex, unicode]
+
+  - id: aho4cj
+    name:
+      zh: aho4cj
+      en: aho4cj
+    category: text
+    repository: https://gitcode.com/qiaoshui/aho4cj
+    package: aho4cj
+    description:
+      zh: 通过 Aho-Corasick 算法在文本中同时搜索多个模式。
+      en: Search text for multiple patterns at once using the Aho-Corasick algorithm.
+    tags: [search, strings]
+
+  - id: audio4cj
+    name:
+      zh: audio4cj
+      en: audio4cj
+    category: misc
+    repository: https://gitcode.com/yuan_1992/audio4cj
+    package: audio4cj
+    description:
+      zh: 识别音频容器、解码为浮点 PCM 并提取音频标签。
+      en: Detect audio containers, decode to floating-point PCM and extract metadata tags.
+    tags: [audio, pcm]
+
+  - id: notify4cj
+    name:
+      zh: notify4cj
+      en: notify4cj
+    category: devtools
+    repository: https://gitcode.com/weixin_52517849/notify4cj
+    package: notify4cj
+    description:
+      zh: 监控文件系统变化的仓颉库，移植自 Rust 的 notify。
+      en: Monitor file system changes with a Cangjie port of Rust’s notify library.
+    tags: [filesystem, events]
