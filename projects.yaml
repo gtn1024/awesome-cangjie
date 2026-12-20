@@ -933,6 +933,19 @@ projects:
       en: spire
     category: web
     repository: https://gitcode.com/soulsoft/spire
+    package:
+      - soulsoft_web_hosting
+      - soulsoft_web_http
+      - soulsoft_web_routing
+      - soulsoft_web_mvc
+      - soulsoft_web_openapi
+      - soulsoft_web_staticfiles
+      - soulsoft_web_cors
+      - soulsoft_web_healthchecks
+      - soulsoft_web_authentication
+      - soulsoft_web_authentication_jwtbearer
+      - soulsoft_web_authentication_cookies
+      - soulsoft_web_authorization
     description:
       zh: Spire (天擎) 一个基于仓颉语言开发、借鉴 ASP.NET Core 设计哲学的现代化 Web 框架。我们与仓颉官方团队共同研发，致力于打造轻量级、高性能、可扩展的应用开发体验。
       en: Spire is a modern web framework developed in Cangjie, inspired by ASP.NET Core design philosophy. Developed jointly with the Cangjie official team, dedicated to creating a lightweight, high-performance, scalable application development experience.
