@@ -1,4 +1,4 @@
-import type { ProjectsData } from '../types/project'
+import type { Project, ProjectsData } from '../types/project'
 import { ref } from 'vue'
 import projectsDataUrl from '../data/projects.json?url'
 
@@ -51,6 +51,12 @@ export function useProjectsData() {
     error,
     loadProjectsData,
   }
+}
+
+export function packageNames(value: Project['package']): string[] {
+  if (!value)
+    return []
+  return Array.isArray(value) ? value : [value]
 }
 
 // Derive a clean host label (github / gitcode) from the repository URL.

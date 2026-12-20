@@ -17,7 +17,7 @@ export interface Project {
   repository: string
   description: LocalizedText
   tags: string[]
-  package?: string
+  package?: string | string[]
 }
 
 export interface ProjectsData {

@@ -2,12 +2,14 @@
 import type { Ref } from 'vue'
 import type { LocalizedText, Project } from '../types/project'
 import { computed, inject, watchEffect } from 'vue'
-import { RouterLink, useRoute } from 'vue-router'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import PackageRegistrySection from '../components/PackageRegistrySection.vue'
+import PackageTabs from '../components/PackageTabs.vue'
 import ProjectCard from '../components/ProjectCard.vue'
-import { hostFrom, useProjectsData } from '../composables/useProjectsData'
+import { hostFrom, packageNames, useProjectsData } from '../composables/useProjectsData'
 
 const route = useRoute()
+const router = useRouter()
 const locale = inject<Ref<'zh' | 'en'>>('locale')
 const t = inject<(_zh: string, _en: string) => string>('t')!
 
@@ -35,9 +37,18 @@ const isOfficial = computed(() => {
   return project.value?.tags.includes('official') ?? false
 })
 
-const encodedPackage = computed(() => {
-  return project.value?.package ? encodeURIComponent(project.value.package) : ''
+const packages = computed(() => packageNames(project.value?.package))
+const activePackage = computed({
+  get() {
+    const pkg = route.query.pkg
+    return typeof pkg === 'string' && packages.value.includes(pkg) ? pkg : packages.value[0] ?? ''
+  },
+  set(name: string) {
+    const pkg = name === packages.value[0] ? undefined : name
+    void router.replace({ query: { ...route.query, pkg }, hash: route.hash })
+  },
 })
+const encodedPackage = computed(() => encodeURIComponent(activePackage.value))
 
 const relatedProjects = computed(() => {
   const current = project.value
@@ -139,11 +150,11 @@ watchEffect(() => {
             Official
           </span>
           <span
-            v-if="project.package"
+            v-if="packages.length === 1"
             class="px-2 py-0.5 rounded border border-gray-200 dark:border-dark-border text-xs font-mono text-gray-600 dark:text-gray-400"
             :title="t('中心仓包名', 'Central registry package name')"
           >
-            pkg:{{ project.package }}
+            pkg:{{ activePackage }}
           </span>
         </div>
 
@@ -166,7 +177,7 @@ watchEffect(() => {
             </svg>
           </a>
 
-          <template v-if="project.package">
+          <template v-if="activePackage">
             <a
               :href="`https://pkg.cangjie-lang.cn/package/${encodedPackage}`"
               target="_blank"
@@ -207,10 +218,19 @@ watchEffect(() => {
       </header>
 
       <!-- Package & Badges Section -->
-      <PackageRegistrySection
-        v-if="project.package"
-        :package-name="project.package"
-      />
+      <div v-if="activePackage" class="space-y-3">
+        <PackageTabs
+          v-if="packages.length > 1"
+          v-model="activePackage"
+          :packages="packages"
+        />
+        <PackageRegistrySection
+          id="package-panel"
+          :role="packages.length > 1 ? 'tabpanel' : undefined"
+          :aria-labelledby="packages.length > 1 ? `pkg-tab-${packages.indexOf(activePackage)}` : undefined"
+          :package-name="activePackage"
+        />
+      </div>
 
       <!-- Related Projects -->
       <section v-if="relatedProjects.length > 0" class="pt-4 border-t border-gray-200 dark:border-dark-border">

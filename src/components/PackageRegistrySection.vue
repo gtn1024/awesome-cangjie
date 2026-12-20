@@ -73,10 +73,12 @@ async function fetchMetadata(pkgName: string) {
     if (!res.ok) {
       throw new Error(`HTTP ${res.status}`)
     }
-    metadata.value = await res.json()
+    const result = await res.json()
+    if (!signal.aborted)
+      metadata.value = result
   }
   catch (err) {
-    if (err instanceof DOMException && err.name === 'AbortError') {
+    if (signal.aborted || (err instanceof DOMException && err.name === 'AbortError')) {
       return
     }
     fetchError.value = true
@@ -132,11 +134,11 @@ onBeforeUnmount(() => {
     <!-- Part A: Central Registry Metadata -->
     <div class="card p-5 sm:p-6">
       <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-gray-200 dark:border-dark-border">
-        <div class="flex items-center gap-2.5">
+        <div class="flex flex-wrap min-w-0 items-center gap-2.5">
           <h2 class="text-sm font-semibold text-gray-900 dark:text-gray-100">
             {{ t('中心仓信息', 'Central Registry') }}
           </h2>
-          <span class="px-2 py-0.5 rounded border border-gray-200 dark:border-dark-border text-xs font-mono text-gray-600 dark:text-gray-400">
+          <span class="break-all px-2 py-0.5 rounded border border-gray-200 dark:border-dark-border text-xs font-mono text-gray-600 dark:text-gray-400">
             {{ packageName }}
           </span>
         </div>
@@ -305,6 +307,7 @@ onBeforeUnmount(() => {
           <div class="flex items-center min-h-[22px]">
             <img
               v-if="!badgeLoadError"
+              :key="badgeUrl"
               :src="badgeUrl"
               :alt="`${packageName} ${activeMetric} badge`"
               class="h-5"

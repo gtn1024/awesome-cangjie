@@ -39,8 +39,14 @@ try {
       throw new Error(`项目 ID 重复: ${item.id}`)
     }
     pids.add(item.id)
-    if (item.package !== undefined && (typeof item.package !== 'string' || item.package.trim().length === 0)) {
-      throw new Error(`项目 ${item.id} 的 package 字段必须为非空字符串`)
+    if (item.package !== undefined) {
+      const names = Array.isArray(item.package) ? item.package : [item.package]
+      if (!names.length || names.some(name => typeof name !== 'string' || !name || name.trim() !== name)) {
+        throw new Error(`项目 ${item.id} 的 package 必须是非空包名或非空包名数组，包名首尾不能有空格`)
+      }
+      if (new Set(names).size !== names.length) {
+        throw new Error(`项目 ${item.id} 的 package 包名重复`)
+      }
     }
   }
 

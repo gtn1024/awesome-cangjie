@@ -21,7 +21,9 @@ const router = createRouter({
       redirect: '/',
     },
   ],
-  scrollBehavior(_to, _from, savedPosition) {
+  scrollBehavior(to, from, savedPosition) {
+    if (to.name === 'project-detail' && to.path === from.path && !savedPosition)
+      return false
     return savedPosition || { top: 0 }
   },
 })

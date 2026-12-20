@@ -6,7 +6,7 @@ import { useRoute } from 'vue-router'
 import CategoryFilter from '../components/CategoryFilter.vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import SearchBar from '../components/SearchBar.vue'
-import { useProjectsData } from '../composables/useProjectsData'
+import { packageNames, useProjectsData } from '../composables/useProjectsData'
 
 const locale = inject<Ref<'zh' | 'en'>>('locale')
 const t = inject<(_zh: string, _en: string) => string>('t')!
@@ -76,9 +76,9 @@ const filteredProjects = computed(() => {
       const name = getText(p.name).toLowerCase()
       const desc = getText(p.description).toLowerCase()
       const tags = p.tags.join(' ').toLowerCase()
-      const pkg = p.package?.toLowerCase() || ''
+      const matchesPackage = packageNames(p.package).some(pkg => pkg.toLowerCase().includes(query))
 
-      return name.includes(query) || desc.includes(query) || tags.includes(query) || pkg.includes(query)
+      return name.includes(query) || desc.includes(query) || tags.includes(query) || matchesPackage
     })
   }
 
