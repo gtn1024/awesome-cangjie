@@ -327,6 +327,42 @@ projects:
       en: TOML parser for Cangjie.
     tags: [toml, parser]
 
+  - id: soulsoft-serialization
+    name:
+      zh: soulsoft_serialization
+      en: soulsoft_serialization
+    category: configuration
+    repository: https://gitcode.com/soulsoft/spire/tree/main/soulsoft_serialization
+    package: soulsoft_serialization
+    description:
+      zh: 通过 @Serialization 宏生成 JSON 读写代码，支持流式处理和自定义转换器。
+      en: Generate JSON readers and writers with the @Serialization macro, with support for streaming and custom converters.
+    tags: [json, serialization, macros]
+
+  - id: soulsoft-serialization-json
+    name:
+      zh: soulsoft_serialization_json
+      en: soulsoft_serialization_json
+    category: configuration
+    repository: https://gitcode.com/soulsoft/soulsoft_serialization_json
+    package: soulsoft_serialization_json
+    description:
+      zh: 通过 build.cj 为已注册的类型生成 JSON 读写代码，无需修改业务模型或实现专用接口。
+      en: Generate JSON codecs for registered types with build.cj without adding annotations or interfaces to application models.
+    tags: [json, serialization, codegen]
+
+  - id: soulsoft-extensions-configuration
+    name:
+      zh: soulsoft_extensions_configuration
+      en: soulsoft_extensions_configuration
+    category: configuration
+    repository: https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_configuration
+    package: soulsoft_extensions_configuration
+    description:
+      zh: 通过统一接口读取 JSON 文件、环境变量、命令行参数和内存字典中的配置。
+      en: Read configuration from JSON files, environment variables, command-line arguments and in-memory dictionaries through one API.
+    tags: [configuration, json, environment]
+
   - id: cjjson
     name:
       zh: cjjson
@@ -436,6 +472,18 @@ projects:
       zh: Redis 客户端 SDK，由仓颉语言实现。兼容 Jedis API。支持 RESP2 和 RESP3 协议。
       en: Redis client SDK implemented in Cangjie. Compatible with Jedis API. Supports RESP2 and RESP3 protocols.
     tags: [redis, database, nosql]
+
+  - id: mysql-connector
+    name:
+      zh: mysql_connector
+      en: mysql_connector
+    category: database
+    repository: https://gitcode.com/soulsoft/mysql
+    package: mysql_connector
+    description:
+      zh: 基于仓颉 CDBC 接口的 MySQL 驱动，支持预处理语句、事务、TLS 和连接池。
+      en: A MySQL driver implementing Cangjie’s CDBC interface with prepared statements, transactions, TLS and connection pooling.
+    tags: [mysql, cdbc, driver]
 
   - id: sqlsharp
     name:
@@ -615,6 +663,18 @@ projects:
       en: A lightweight cron job scheduler with cron expressions, predefined schedules, and runtime add/remove.
     tags: [scheduler, cron, job, crontab]
 
+  - id: soulsoft-scheduler
+    name:
+      zh: soulsoft_scheduler
+      en: soulsoft_scheduler
+    category: job-scheduling
+    repository: https://gitcode.com/soulsoft/scheduler
+    package: soulsoft_scheduler
+    description:
+      zh: 按 Cron 表达式或固定间隔调度任务，支持任务监听和并发控制。
+      en: Schedule jobs with cron expressions or fixed intervals, monitor job events and control concurrent execution.
+    tags: [cron, scheduler, jobs]
+
   - id: quartz4cj
     name:
       zh: quartz4cj
@@ -694,6 +754,18 @@ projects:
       en: Command-line framework written in Cangjie, designed to simplify the creation of CLI interfaces. Provides a declarative way to define commands, subcommands, and parameters, automatically handling input parsing, help generation, and parameter validation.
     tags: [cli, framework, parser, argparse]
 
+  - id: soulsoft-extensions-injection
+    name:
+      zh: soulsoft_extensions_injection
+      en: soulsoft_extensions_injection
+    category: devtools
+    repository: https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_injection
+    package: soulsoft_extensions_injection
+    description:
+      zh: 依赖注入容器，支持构造函数注入、作用域管理和按键解析服务。
+      en: A dependency injection container with constructor injection, service scopes and keyed service resolution.
+    tags: [dependency-injection, ioc]
+
   - id: derive_macros
     name:
       zh: derive_macros
@@ -726,6 +798,18 @@ projects:
       zh: 检测文件是否为 PNG 图像。
       en: Detect whether a file is a PNG image.
     tags: [png, image, detection]
+
+  - id: soulsoft-extensions-objectpool
+    name:
+      zh: soulsoft_extensions_objectpool
+      en: soulsoft_extensions_objectpool
+    category: misc
+    repository: https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_objectpool
+    package: soulsoft_extensions_objectpool
+    description:
+      zh: 通过对象池复用实例，可自定义创建和归还策略，并清理可释放的对象。
+      en: Reuse objects with configurable creation and return policies and automatic cleanup of disposable instances.
+    tags: [object-pool, resources]
 
   - id: snowflake4cj
     name:
@@ -815,6 +899,18 @@ projects:
       en: Lightweight HTTP client supporting request and response interception.
     tags: [http, client]
 
+  - id: soulsoft-net-http
+    name:
+      zh: soulsoft_net_http
+      en: soulsoft_net_http
+    category: networking
+    repository: https://gitcode.com/soulsoft/spire/tree/main/soulsoft_net_http
+    package: soulsoft_net_http
+    description:
+      zh: 封装 HTTP 请求和响应，支持读取文本、字节数组和 JSON 数据。
+      en: An HTTP client for sending requests and reading responses as text, byte arrays or JSON.
+    tags: [http, client, json]
+
   - id: httpclient4cj
     name:
       zh: httpclient4cj
@@ -892,6 +988,18 @@ projects:
       zh: 图论数据结构和算法库，提供多种图结构实现及常用图算法。
       en: Graph theory data structures and algorithms library, providing various graph structure implementations and common graph algorithms.
     tags: [graph, algorithm, data-structure, graph-theory]
+
+  - id: soulsoft-formats-asn1
+    name:
+      zh: soulsoft_formats_asn1
+      en: soulsoft_formats_asn1
+    category: security
+    repository: https://gitcode.com/soulsoft/asn1
+    package: soulsoft_formats_asn1
+    description:
+      zh: 按 BER、CER 和 DER 规则读写 ASN.1 数据，支持流式写入和嵌套结构。
+      en: Read and write ASN.1 data using BER, CER or DER, with streaming output and support for nested structures.
+    tags: [asn1, ber, cer, der]
 
   - id: jwt4cj
     name:
