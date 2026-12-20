@@ -1374,6 +1374,10 @@ projects:
       en: PodTest
     category: testing
     repository: https://github.com/gtn1024/podtest
+    package:
+      - podtest_core
+      - podtest_mysql
+      - podtest_postgresql
     description:
       zh: 仓颉的容器化测试库，灵感来自 Testcontainers，支持 Docker/Podman 自动检测、流式构建器 API、多种等待策略与 PostgreSQL/MySQL 模块。
       en: Containerized testing library for Cangjie inspired by Testcontainers, with Docker/Podman auto-detection, fluent builder API, multiple wait strategies and PostgreSQL/MySQL modules.
@@ -1408,6 +1412,7 @@ projects:
       en: zmq4cj
     category: networking
     repository: https://github.com/gtn1024/zmq4cj
+    package: zmq
     description:
       zh: ZeroMQ (libzmq v4.3.5) 的仓颉绑定，静态链接，运行时零外部依赖，支持 REQ/REP、PUB/SUB、PUSH/PULL 等核心模式与内置代理。
       en: ZeroMQ (libzmq v4.3.5) bindings for Cangjie, static linking, zero external runtime dependencies, supporting core patterns like REQ/REP, PUB/SUB, PUSH/PULL and built-in proxy.
