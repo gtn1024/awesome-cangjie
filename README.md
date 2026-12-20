@@ -46,6 +46,7 @@
 - [CangjieMagic](https://gitcode.com/Cangjie-TPC/CangjieMagic) - LLM Agent 开发框架基于仓颉编程语言构建，主要特性包括：Agent DSL、支持MCP协议、支持模块化调用、支持智能任务规划。
 - [CangChain](https://gitcode.com/Cangjie-TPC/CangChain) - 基于仓颉的多智能体协同框架。
 - [cjh](https://atomgit.com/qq8864/cjh) - 用仓颉从零实现的终端编码代理（Coding Agent Harness）：静态单二进制零依赖，含 TUI 与内置 Web 界面、工具调用与审批、插件信任链。
+- [Metis-agent](https://github.com/l3gi0nXXXX/Metis-agent) - 基于 magic-cli 和 CangjieMagic 构建的仓颉个人 AI 助手。
 
 ### 数据集合
 
@@ -74,6 +75,9 @@
 - [redis-sdk](https://gitcode.com/Cangjie-TPC/redis-sdk) - Redis 客户端 SDK，由仓颉语言实现。兼容 Jedis API。支持 RESP2 和 RESP3 协议。
 - [sqlsharp](https://gitcode.com/soulsoft/sqlsharp) - 一款灵感来自 C# 的 ADO.NET + Dapper 设计的 ORM。
 - [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) - 用 Cangjie 语言实现的高效、简洁的键值存储库，支持快速的数据查找、插入、删除，并具备排序数据获取、范围扫描、并发安全等高级功能，适用于需要高性能数据存储的场景。
+- [sqlite_driver](https://gitcode.com/ZhaoJun-zfh/sqlite-driver) - 实现 std.database.sql 接口的纯仓颉 SQLite 驱动。
+- [postgres_driver](https://gitcode.com/ZhaoJun-zfh/postgres-driver) - 实现 PostgreSQL v3 协议的纯仓颉驱动，兼容 openGauss。
+- [Refine](https://atomgit.com/ystyle/refine) - 通过宏在编译期检查查询条件并生成 SQL 和对象映射代码的 ORM。
 
 ### 分布式系统
 
@@ -94,6 +98,7 @@
 - [terminalcolor](https://gitcode.com/Cangjie-SIG/terminalcolor) - 符合直觉的终端颜色库，看一眼就会使用。
 - [ansies4cj](https://gitcode.com/Cangjie-SIG/ansies4cj) - ANSI 转义序列库，提供终端颜色、样式、光标控制和屏幕操作功能。
 - [termcolor](https://github.com/gtn1024/termcolor) - 仓颉极简的终端 ANSI 颜色格式化库，零依赖，支持嵌套颜色组合与可禁用颜色。
+- [CJX](https://github.com/guyu-Shang/cjx) - 在命令行列出、添加和移除 cjpm 项目依赖，检查开发环境。
 
 ### 开发工具
 
@@ -103,6 +108,10 @@
 - [CodeLattice](https://gitcode.com/aiulms/codelattice) - 用 Rust 编写的本地代码图谱引擎，静态分析仓颉等 8 种语言的项目结构、符号与调用关系，提供影响面分析与变更审查上下文，可通过 CLI、JSON 与 MCP 工具供 AI 编程助手使用。
 - [cjreleaser](https://github.com/gtn1024/cjreleaser) - 仓颉 monorepo 包自动化发布工具，支持工作区成员发现、依赖拓扑排序、预检、dry-run 与 bundle-only 模式。
 - [cjpkg-badges](https://github.com/gtn1024/cjpkg-badges) - 仓颉中心仓包的 SVG badge 服务，输入包名即可生成可粘贴进 README 的版本、下载量、许可证等边缘缓存徽章。
+- [embed-cj](https://atomgit.com/ystyle/embed-cj) - 用仓颉宏将文本、二进制文件或整个目录嵌入程序。
+- [cjvs](https://github.com/ystyle/cjvs) - 在 Linux、macOS 和 Windows 上安装和切换仓颉 SDK 版本。
+- [cjreg](https://github.com/ystyle/cjreg) - 兼容 cjpm 的私有包仓库，支持多上游代理和 Web 管理。
+- [windows-cj](https://github.com/Zxilly/windows-cj) - 面向仓颉的 Windows API 绑定与生成工具，涵盖 Win32、COM、WinRT 和 WinUI 3。
 
 ### 编辑器
 
@@ -116,6 +125,8 @@
 - [CJQT](https://gitcode.com/Cangjie-TPC/CJQT) - 仓颉语言对 Qt 封装库。
 - [CJGUI](https://gitcode.com/aiulms/cjgui) - 面向人和 AI 共同工作的仓颉自绘 GUI 框架：仓颉组件与布局、Metal 场景合成、公开对象与授权动作 API 支持人机接续编辑同一份应用状态（开发预览，macOS 优先）。
 - [cj-tauri](https://atomgit.com/qq8864/cj-tauri) - 用仓颉写桌面应用的类 Tauri 混合框架：后端静态编译 + 系统 WebView（WebView2 / WebKitGTK / ArkWeb）前端，含 IPC 双向桥、能力白名单与插件体系（14 个官方插件），产物几 MB 级，Windows / Linux / 鸿蒙 PC 均已实机跑通，可 `npx cj-tauri create` 起工程。
+- [CangjieSDL](https://github.com/SunriseSummer/CangjieSDL) - 封装 SDL 的仓颉图形与多媒体库，提供窗口管理、图形绘制和局部重绘。
+- [苍翠（CUI）](https://github.com/SunriseSummer/CangjieGUI) - 跨平台声明式桌面 GUI 框架，提供自绘组件、状态管理和图像渲染。
 
 ### 任务调度
 
@@ -149,6 +160,7 @@
 - [matrix4cj](https://gitcode.com/Cangjie-TPC/matrix4cj) - 用于构建和操作稠密矩阵的线性代数库。
 - [stats4cj](https://gitcode.com/Chemxy/stats4cj) - 由仓颉实现的数学统计库。
 - [cjnum](https://gitcode.com/Cangjie-SIG/cjnum) - 仓颉数值计算库，提供数学函数、科学计算和数值分析功能。
+- [泼墨（PlotMore）](https://github.com/SunriseSummer/PlotMore) - 仓颉科学绘图库，支持交互式图表展示和图像导出。
 
 ### 安全加密
 

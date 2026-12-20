@@ -1025,3 +1025,139 @@ projects:
       zh: 仓颉中心仓包的 SVG badge 服务，输入包名即可生成可粘贴进 README 的版本、下载量、许可证等边缘缓存徽章。
       en: Edge-cached SVG badge service for Cangjie central registry packages, generating README-ready badges for version, downloads, license, Cangjie version, and size.
     tags: [badge, svg, cjpkg, readme]
+
+  - id: sqlite-driver
+    name:
+      zh: sqlite_driver
+      en: sqlite_driver
+    category: database
+    repository: https://gitcode.com/ZhaoJun-zfh/sqlite-driver
+    package: sqlite_driver
+    description:
+      zh: 实现 std.database.sql 接口的纯仓颉 SQLite 驱动。
+      en: Pure Cangjie SQLite driver implementing the std.database.sql interface.
+    tags: [sqlite, sql, driver]
+
+  - id: postgres-driver
+    name:
+      zh: postgres_driver
+      en: postgres_driver
+    category: database
+    repository: https://gitcode.com/ZhaoJun-zfh/postgres-driver
+    package: postgres_driver
+    description:
+      zh: 实现 PostgreSQL v3 协议的纯仓颉驱动，兼容 openGauss。
+      en: Pure Cangjie driver for the PostgreSQL v3 protocol with openGauss support.
+    tags: [postgresql, opengauss, sql, driver]
+
+  - id: refine
+    name:
+      zh: Refine
+      en: Refine
+    category: database
+    repository: https://atomgit.com/ystyle/refine
+    package: refine
+    description:
+      zh: 通过宏在编译期检查查询条件并生成 SQL 和对象映射代码的 ORM。
+      en: An ORM that uses macros to check queries and generate SQL and object mappings at compile time.
+    tags: [orm, sql, macros]
+
+  - id: embed-cj
+    name:
+      zh: embed-cj
+      en: embed-cj
+    category: devtools
+    repository: https://atomgit.com/ystyle/embed-cj
+    package: embed
+    description:
+      zh: 用仓颉宏将文本、二进制文件或整个目录嵌入程序。
+      en: Cangjie macros for embedding text, binary files and entire directories in a program.
+    tags: [embed, macros, resources]
+
+  - id: cjvs
+    name:
+      zh: cjvs
+      en: cjvs
+    category: devtools
+    repository: https://github.com/ystyle/cjvs
+    description:
+      zh: 在 Linux、macOS 和 Windows 上安装和切换仓颉 SDK 版本。
+      en: Install and switch between Cangjie SDK versions on Linux, macOS and Windows.
+    tags: [sdk, version-manager]
+
+  - id: cjreg
+    name:
+      zh: cjreg
+      en: cjreg
+    category: devtools
+    repository: https://github.com/ystyle/cjreg
+    description:
+      zh: 兼容 cjpm 的私有包仓库，支持多上游代理和 Web 管理。
+      en: A private package registry for cjpm with a web console and support for multiple upstream proxies.
+    tags: [cjpm, registry, proxy]
+
+  - id: cjx
+    name:
+      zh: CJX
+      en: CJX
+    category: cli
+    repository: https://github.com/guyu-Shang/cjx
+    description:
+      zh: 在命令行列出、添加和移除 cjpm 项目依赖，检查开发环境。
+      en: A CLI for listing, adding and removing cjpm dependencies and checking the development environment.
+    tags: [cjpm, cli, dependencies]
+
+  - id: windows-cj
+    name:
+      zh: windows-cj
+      en: windows-cj
+    category: devtools
+    repository: https://github.com/Zxilly/windows-cj
+    description:
+      zh: 面向仓颉的 Windows API 绑定与生成工具，涵盖 Win32、COM、WinRT 和 WinUI 3。
+      en: Windows API bindings and code generators for Cangjie covering Win32, COM, WinRT and WinUI 3.
+    tags: [windows, ffi, bindings]
+
+  - id: cangjie-sdl
+    name:
+      zh: CangjieSDL
+      en: CangjieSDL
+    category: gui
+    repository: https://github.com/SunriseSummer/CangjieSDL
+    description:
+      zh: 封装 SDL 的仓颉图形与多媒体库，提供窗口管理、图形绘制和局部重绘。
+      en: SDL bindings for Cangjie with window management, drawing primitives and partial redraws.
+    tags: [sdl, graphics, multimedia]
+
+  - id: cangjie-gui
+    name:
+      zh: 苍翠（CUI）
+      en: CUI (CangjieGUI)
+    category: gui
+    repository: https://github.com/SunriseSummer/CangjieGUI
+    description:
+      zh: 跨平台声明式桌面 GUI 框架，提供自绘组件、状态管理和图像渲染。
+      en: A cross-platform declarative desktop GUI framework with custom-drawn widgets, state management and image rendering.
+    tags: [gui, desktop, declarative]
+
+  - id: plotmore
+    name:
+      zh: 泼墨（PlotMore）
+      en: PlotMore
+    category: science
+    repository: https://github.com/SunriseSummer/PlotMore
+    description:
+      zh: 仓颉科学绘图库，支持交互式图表展示和图像导出。
+      en: A scientific plotting library for Cangjie with interactive charts and image export.
+    tags: [plotting, visualization, charts]
+
+  - id: metis-agent
+    name:
+      zh: Metis-agent
+      en: Metis-agent
+    category: ai
+    repository: https://github.com/l3gi0nXXXX/Metis-agent
+    description:
+      zh: 基于 magic-cli 和 CangjieMagic 构建的仓颉个人 AI 助手。
+      en: A personal AI assistant written in Cangjie and built on magic-cli and CangjieMagic.
+    tags: [ai, agent, assistant]
