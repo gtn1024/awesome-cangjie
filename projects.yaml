@@ -1100,10 +1100,251 @@ projects:
       en: fountain
     category: web
     repository: https://gitcode.com/Cangjie-TPC/fountain
+    package:
+      - fountain::fountain
+      - fountain::fboot
+      - fountain::f_app
+      - fountain::f_bean
+      - fountain::f_aspect
+      - fountain::f_http
+      - fountain::f_httpclient
+      - fountain::f_mvc
+      - fountain::f_orm
+      - fountain::f_security
+      - fountain::f_rpc
+      - fountain::f_jsonrpc
+      - fountain::f_ticktock
+      - fountain::f_config
+      - fountain::f_log
     description:
-      zh: 一个用于服务器应用开发的综合工具库。
-      en: A comprehensive toolkit for server application development.
-    tags: [web, framework, server]
+      zh: 仓颉服务端应用框架，提供依赖注入、面向切面编程、MVC、ORM、远程调用和任务调度。
+      en: A Cangjie server framework with dependency injection, aspect-oriented programming, MVC, ORM, remote procedure calls and job scheduling.
+    tags: [web, framework, server, mvc, orm]
+
+  - id: fountain-excel
+    name:
+      zh: f_excel
+      en: f_excel
+    category: documents
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_excel
+    package: fountain::f_excel
+    description:
+      zh: 流式读写 XLSX 工作簿，支持日期识别和合并单元格。
+      en: Stream XLSX workbooks in and out with support for date detection and merged cells.
+    tags: [fountain, excel, xlsx, streaming]
+
+  - id: fountain-xml
+    name:
+      zh: f_xml
+      en: f_xml
+    category: configuration
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_xml
+    package: fountain::f_xml
+    description:
+      zh: 解析和生成 XML 1.0 文档，支持流式事件与 DOM 树两种处理方式。
+      en: Parse and generate XML 1.0 documents using streaming events or a DOM tree.
+    tags: [fountain, xml, dom, parser]
+
+  - id: fountain-svg
+    name:
+      zh: f_svg
+      en: f_svg
+    category: gui
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_svg
+    package: fountain::f_svg
+    description:
+      zh: 用纯仓颉解析和渲染 SVG 文档，支持类型化 DOM 和 CSS 样式。
+      en: Parse and render SVG documents in pure Cangjie with a typed DOM and CSS styling.
+    tags: [fountain, svg, graphics, rendering]
+
+  - id: fountain-chart
+    name:
+      zh: f_chart
+      en: f_chart
+    category: science
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_chart
+    package: fountain::f_chart
+    description:
+      zh: 用 JSON 描述数据和样式，通过 f_svg 生成 SVG 图表。
+      en: Generate SVG charts from JSON data and style specifications using f_svg.
+    tags: [fountain, charts, visualization, svg]
+
+  - id: fountain-zip
+    name:
+      zh: f_zip
+      en: f_zip
+    category: compression
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_zip
+    package: fountain::f_zip
+    description:
+      zh: 读写 ZIP 和 ZIP64 归档，支持流式写入和 Deflate 压缩。
+      en: Read and write ZIP and ZIP64 archives with streaming output and Deflate compression.
+    tags: [fountain, zip, zip64, archive]
+
+  - id: fountain-email
+    name:
+      zh: f_email
+      en: f_email
+    category: networking
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_email
+    package: fountain::f_email
+    description:
+      zh: 通过 SMTP 发送邮件，通过 POP3 或 IMAP 收取邮件，并解析和生成 MIME 消息。
+      en: Send mail over SMTP, retrieve it over POP3 or IMAP, and parse and compose MIME messages.
+    tags: [fountain, smtp, pop3, imap, mime]
+
+  - id: fountain-store
+    name:
+      zh: f_store
+      en: f_store
+    category: database
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_store
+    package: fountain::f_store
+    description:
+      zh: 基于 LSM 树的键值存储引擎，使用预写日志记录数据变更。
+      en: A key-value storage engine built on an LSM tree with a write-ahead log.
+    tags: [fountain, lsm-tree, storage, key-value]
+
+  - id: fountain-mockdb
+    name:
+      zh: f_mockdb
+      en: f_mockdb
+    category: testing
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_mockdb
+    package: fountain::f_mockdb
+    description:
+      zh: 模拟数据库驱动，在测试中预设查询结果。
+      en: Simulate a database driver and supply query results in tests.
+    tags: [fountain, testing, mock, database]
+
+  - id: fountain-jit
+    name:
+      zh: f_jit
+      en: f_jit
+    category: devtools
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_jit
+    package: fountain::f_jit
+    description:
+      zh: 将仓颉方言编译为字节码，支持解释执行和即时编译。
+      en: Compile a Cangjie dialect to bytecode and run it through an interpreter or a JIT compiler.
+    tags: [fountain, jit, compiler, bytecode]
+
+  - id: fountain-tui
+    name:
+      zh: f_tui
+      en: f_tui
+    category: cli
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_tui
+    package: fountain::f_tui
+    description:
+      zh: 面向 Unix 的终端后端，提供按键解码、终端尺寸检测和 ANSI 差分渲染。
+      en: A Unix terminal backend with key decoding, terminal size detection and incremental ANSI rendering.
+    tags: [fountain, tui, terminal, unix]
+
+  - id: fountain-rx
+    name:
+      zh: f_rx
+      en: f_rx
+    category: concurrency
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_rx
+    package: fountain::f_rx
+    description:
+      zh: 用可观察序列和观察者构建响应式数据流。
+      en: Build reactive data streams with observables and observers.
+    tags: [fountain, reactive, streams, observable]
+
+  - id: fountain-jwt
+    name:
+      zh: f_jwt
+      en: f_jwt
+    category: security
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_jwt
+    package: fountain::f_jwt
+    description:
+      zh: 生成和验证 JSON Web Token，支持多种签名算法。
+      en: Create and verify JSON Web Tokens with a choice of signature algorithms.
+    tags: [fountain, jwt, tokens]
+
+  - id: fountain-concurrent
+    name:
+      zh: f_concurrent
+      en: f_concurrent
+    category: concurrency
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_concurrent
+    package: fountain::f_concurrent
+    description:
+      zh: 提供并发集合、限流和负载均衡算法。
+      en: Concurrent collections, rate limiters and load balancing algorithms.
+    tags: [fountain, concurrency, rate-limiting, load-balancing]
+
+  - id: fountain-bloom
+    name:
+      zh: f_bloom
+      en: f_bloom
+    category: collection
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_bloom
+    package: fountain::f_bloom
+    description:
+      zh: 用布隆过滤器判断元素是否可能存在于集合中。
+      en: Use a Bloom filter to test whether an element may belong to a set.
+    tags: [fountain, bloom-filter, probabilistic]
+
+  - id: fountain-hydra
+    name:
+      zh: Fountain Hydra
+      en: Fountain Hydra
+    category: database
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/f_hydra
+    package:
+      - fountain::f_hydra
+      - fountain::fhydra
+    description:
+      zh: 基于 f_store 的向量存储，可嵌入应用进程或作为 JSON-RPC 服务运行。
+      en: A vector store backed by f_store, available as an embedded library or a JSON-RPC service.
+    tags: [fountain, vector-database, storage, json-rpc]
+
+  - id: fountain-mq
+    name:
+      zh: Fountain MQ
+      en: Fountain MQ
+    category: distributed
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/fmq
+    package:
+      - fountain::fmq
+      - fountain::f_mq
+    description:
+      zh: 消息队列服务端与客户端，提供队列管理工具和共享通信接口。
+      en: A message queue server and client with a management tool and shared messaging APIs.
+    tags: [fountain, messaging, queue, client]
+
+  - id: fountain-dbm
+    name:
+      zh: Fountain DBM
+      en: Fountain DBM
+    category: database
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/fdbm
+    package:
+      - fountain::fdbm
+      - fountain::f_dbd
+      - fountain::f_dbm
+    description:
+      zh: 数据库中间件及配套驱动，支持分库路由、读写分离和自定义 ID 生成器。
+      en: Database middleware and driver with shard routing, read/write splitting and pluggable ID generators.
+    tags: [fountain, database, sharding, middleware]
+
+  - id: fountain-probe
+    name:
+      zh: Fountain Probe
+      en: Fountain Probe
+    category: observability
+    repository: https://gitcode.com/Cangjie-TPC/fountain/tree/master/fprobe
+    package:
+      - fountain::fprobe
+      - fountain::f_probe
+    description:
+      zh: 通过节点代理采集主机和服务指标，集中展示多节点数据并发送告警。
+      en: Collect host and service metrics with node agents and aggregate them for dashboards and alerts.
+    tags: [fountain, monitoring, metrics, alerts]
 
   - id: mustache-cj
     name:
