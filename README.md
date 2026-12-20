@@ -80,6 +80,9 @@
 ### 配置管理
 
 - [cangjie_toml](https://gitcode.com/PermissionDog/cangjie_toml) - 仓颉的 TOML 解析器。
+- [soulsoft_serialization](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_serialization) - 通过 @Serialization 宏生成 JSON 读写代码，支持流式处理和自定义转换器。
+- [soulsoft_serialization_json](https://gitcode.com/soulsoft/soulsoft_serialization_json) - 通过 build.cj 为已注册的类型生成 JSON 读写代码，无需修改业务模型或实现专用接口。
+- [soulsoft_extensions_configuration](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_configuration) - 通过统一接口读取 JSON 文件、环境变量、命令行参数和内存字典中的配置。
 - [cjjson](https://gitcode.com/Cangjie-TPC/cangjieJSON) - 仓颉的 JSON 序列化/反序列化库。
 - [CJson](https://gitcode.com/Cangjie-TPC/CJson) - JSON 序列化/反序列化工具。
 - [ini4cj](https://gitcode.com/Cangjie-TPC/ini4cj) - INI 文件解析器。
@@ -94,6 +97,7 @@
 - [mysqlclient4cj](https://gitcode.com/Cangjie-SIG/mysql-driver) - 仓颉原生 MySQL 客户端驱动，支持 TIDB、OceanBase 等。
 - [opengauss-driver](https://gitcode.com/Cangjie-TPC/opengauss-driver) - openGauss 和 PostgreSQL 客户端驱动。
 - [redis-sdk](https://gitcode.com/Cangjie-TPC/redis-sdk) - Redis 客户端 SDK，由仓颉语言实现。兼容 Jedis API。支持 RESP2 和 RESP3 协议。
+- [mysql_connector](https://gitcode.com/soulsoft/mysql) - 基于仓颉 CDBC 接口的 MySQL 驱动，支持预处理语句、事务、TLS 和连接池。
 - [sqlsharp](https://gitcode.com/soulsoft/sqlsharp) - 一款灵感来自 C# 的 ADO.NET + Dapper 设计的 ORM。
 - [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) - 用 Cangjie 语言实现的高效、简洁的键值存储库，支持快速的数据查找、插入、删除，并具备排序数据获取、范围扫描、并发安全等高级功能，适用于需要高性能数据存储的场景。
 - [sqlite_driver](https://gitcode.com/ZhaoJun-zfh/sqlite-driver) - 实现 std.database.sql 接口的纯仓颉 SQLite 驱动。
@@ -145,6 +149,7 @@
 
 ### 开发工具
 
+- [soulsoft_extensions_injection](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_injection) - 依赖注入容器，支持构造函数注入、作用域管理和按键解析服务。
 - [derive_macros](https://gitcode.com/OpenCangjieCommunity/derive_macros) - 为仓颉导出宏。
 - [cjbind](https://github.com/cjbind/cjbind) - 自动生成 C 库到仓颉的 FFI 绑定代码。
 - [J2CJ](https://gitcode.com/Cangjie-SIG/j2cj) - 基于 AST 转换的 Java 到 Cangjie 源码转换工具，兼容 Java 生态，简化代码迁移。
@@ -183,6 +188,7 @@
 ### 任务调度
 
 - [louke](https://github.com/zhh2001/louke) - 基于 cron 表达式的轻量定时任务调度库，支持预定义宏与固定间隔，可在运行时增删任务。
+- [soulsoft_scheduler](https://gitcode.com/soulsoft/scheduler) - 按 Cron 表达式或固定间隔调度任务，支持任务监听和并发控制。
 - [quartz4cj](https://gitcode.com/Cangjie-TPC/quartz4cj) - 功能丰富的开源作业调度库。
 - [cron-cj](https://gitcode.com/ystyle/cron-cj) - 从 robfig/cron 移植的定时任务调度器。
 
@@ -198,6 +204,7 @@
 - [cjdotenv](https://github.com/gtn1024/cjdotenv) - 仓颉库用于从 .env 加载环境变量。
 - [filetype4cj](https://gitcode.com/Cangjie-SIG/filetype4cj) - 通过检查魔数签名推断文件和 MIME 类型。
 - [is_png_cj](https://gitcode.com/PermissionDog/is-png-cj) - 检测文件是否为 PNG 图像。
+- [soulsoft_extensions_objectpool](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_objectpool) - 通过对象池复用实例，可自定义创建和归还策略，并清理可释放的对象。
 - [snowflake4cj](https://github.com/gtn1024/snowflake4cj) - 仓颉的 Snowflake 算法实现。
 - [cjic](https://github.com/gtn1024/cjic) - 仓颉的依赖注入（DI）/ IoC 容器库，支持基于注解的注入（@Inject、@Named）、模块化绑定、单例与命名绑定。
 - [audio4cj](https://gitcode.com/yuan_1992/audio4cj) - 识别音频容器、解码为浮点 PCM 并提取音频标签。
@@ -205,6 +212,7 @@
 ### 网络编程
 
 - [ginger](https://gitcode.com/Chemxy/ginger) - 轻量级 HTTP 客户端，支持拦截请求和响应。
+- [soulsoft_net_http](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_net_http) - 封装 HTTP 请求和响应，支持读取文本、字节数组和 JSON 数据。
 - [httpclient4cj](https://gitcode.com/Cangjie-TPC/httpclient4cj) - 高效的 HTTP 客户端。
 - [hyperion](https://gitcode.com/Cangjie-TPC/hyperion) - 一个用仓颉语言实现的 TCP 通信框架，支持添加自定义编码器和 IoFilter 以处理推送和弹出消息。
 - [feign4cj](https://gitcode.com/Cangjie-SIG/feign4cj) - 基于宏的声明式 HTTP 客户端，受 Feign 启发，通过接口定义 HTTP API。
@@ -231,6 +239,7 @@
 
 ### 安全加密
 
+- [soulsoft_formats_asn1](https://gitcode.com/soulsoft/asn1) - 按 BER、CER 和 DER 规则读写 ASN.1 数据，支持流式写入和嵌套结构。
 - [jwt4cj](https://gitcode.com/Cangjie-TPC/jwt4cj) - 生成和验证 JSON Web Tokens，支持 Payload 验证、HMAC 算法签名和验证、RSA 算法签名和验证，以及 ECDSA 算法签名和验证。
 - [md2_cj](https://gitcode.com/Cangjie-TPC/md2_cj) - 仓颉版 MD2 摘要算法。
 - [casbin4cj](https://gitcode.com/ZhaoJun-zfh/casbin4cj) - 基于 Casbin 的 PERM 模型定义访问策略，支持 ACL 和角色权限控制。

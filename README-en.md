@@ -80,6 +80,9 @@ English | [中文](README.md)
 ### Configuration
 
 - [cangjie_toml](https://gitcode.com/PermissionDog/cangjie_toml) - TOML parser for Cangjie.
+- [soulsoft_serialization](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_serialization) - Generate JSON readers and writers with the @Serialization macro, with support for streaming and custom converters.
+- [soulsoft_serialization_json](https://gitcode.com/soulsoft/soulsoft_serialization_json) - Generate JSON codecs for registered types with build.cj without adding annotations or interfaces to application models.
+- [soulsoft_extensions_configuration](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_configuration) - Read configuration from JSON files, environment variables, command-line arguments and in-memory dictionaries through one API.
 - [cjjson](https://gitcode.com/Cangjie-TPC/cangjieJSON) - JSON serialization/deserialization library for Cangjie.
 - [CJson](https://gitcode.com/Cangjie-TPC/CJson) - JSON serialization/deserialization tool.
 - [ini4cj](https://gitcode.com/Cangjie-TPC/ini4cj) - INI file parser.
@@ -94,6 +97,7 @@ English | [中文](README.md)
 - [mysqlclient4cj](https://gitcode.com/Cangjie-SIG/mysql-driver) - Native MySQL client driver for Cangjie, supporting TiDB, OceanBase, etc.
 - [opengauss-driver](https://gitcode.com/Cangjie-TPC/opengauss-driver) - openGauss and PostgreSQL client driver.
 - [redis-sdk](https://gitcode.com/Cangjie-TPC/redis-sdk) - Redis client SDK implemented in Cangjie. Compatible with Jedis API. Supports RESP2 and RESP3 protocols.
+- [mysql_connector](https://gitcode.com/soulsoft/mysql) - A MySQL driver implementing Cangjie’s CDBC interface with prepared statements, transactions, TLS and connection pooling.
 - [sqlsharp](https://gitcode.com/soulsoft/sqlsharp) - An ORM inspired by C#'s ADO.NET + Dapper design.
 - [simplekv](https://gitcode.com/Cangjie-SIG/simplekv) - Efficient and concise key-value storage library implemented in Cangjie, supporting fast data lookup, insertion, and deletion, with advanced features like sorted data retrieval, range scanning, and concurrent safety, suitable for high-performance data storage scenarios.
 - [sqlite_driver](https://gitcode.com/ZhaoJun-zfh/sqlite-driver) - Pure Cangjie SQLite driver implementing the std.database.sql interface.
@@ -145,6 +149,7 @@ English | [中文](README.md)
 
 ### Developer Tools
 
+- [soulsoft_extensions_injection](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_injection) - A dependency injection container with constructor injection, service scopes and keyed service resolution.
 - [derive_macros](https://gitcode.com/OpenCangjieCommunity/derive_macros) - Derive macros for Cangjie.
 - [cjbind](https://github.com/cjbind/cjbind) - Automatically generate FFI binding code from C libraries to Cangjie.
 - [J2CJ](https://gitcode.com/Cangjie-SIG/j2cj) - Java to Cangjie source code transformation tool based on AST conversion, compatible with Java ecosystem, simplifying code migration.
@@ -183,6 +188,7 @@ English | [中文](README.md)
 ### Job Scheduling
 
 - [louke](https://github.com/zhh2001/louke) - A lightweight cron job scheduler with cron expressions, predefined schedules, and runtime add/remove.
+- [soulsoft_scheduler](https://gitcode.com/soulsoft/scheduler) - Schedule jobs with cron expressions or fixed intervals, monitor job events and control concurrent execution.
 - [quartz4cj](https://gitcode.com/Cangjie-TPC/quartz4cj) - Feature-rich open source job scheduling library.
 - [cron-cj](https://gitcode.com/ystyle/cron-cj) - A cron scheduler ported from robfig/cron.
 
@@ -198,6 +204,7 @@ English | [中文](README.md)
 - [cjdotenv](https://github.com/gtn1024/cjdotenv) - Cangjie library for loading environment variables from .env files.
 - [filetype4cj](https://gitcode.com/Cangjie-SIG/filetype4cj) - Infer file and MIME types by checking magic number signatures.
 - [is_png_cj](https://gitcode.com/PermissionDog/is-png-cj) - Detect whether a file is a PNG image.
+- [soulsoft_extensions_objectpool](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_extensions_objectpool) - Reuse objects with configurable creation and return policies and automatic cleanup of disposable instances.
 - [snowflake4cj](https://github.com/gtn1024/snowflake4cj) - Snowflake algorithm implementation for Cangjie.
 - [cjic](https://github.com/gtn1024/cjic) - Dependency injection (DI) / IoC container library for Cangjie, supporting annotation-based injection (@Inject, @Named), module-based binding, singleton and named bindings.
 - [audio4cj](https://gitcode.com/yuan_1992/audio4cj) - Detect audio containers, decode to floating-point PCM and extract metadata tags.
@@ -205,6 +212,7 @@ English | [中文](README.md)
 ### Networking
 
 - [ginger](https://gitcode.com/Chemxy/ginger) - Lightweight HTTP client supporting request and response interception.
+- [soulsoft_net_http](https://gitcode.com/soulsoft/spire/tree/main/soulsoft_net_http) - An HTTP client for sending requests and reading responses as text, byte arrays or JSON.
 - [httpclient4cj](https://gitcode.com/Cangjie-TPC/httpclient4cj) - Efficient HTTP client.
 - [hyperion](https://gitcode.com/Cangjie-TPC/hyperion) - A TCP communication framework implemented in Cangjie, supporting custom encoders and IoFilters for handling message push and pop.
 - [feign4cj](https://gitcode.com/Cangjie-SIG/feign4cj) - Macro-based declarative HTTP client inspired by Feign, defining HTTP APIs through interfaces.
@@ -231,6 +239,7 @@ English | [中文](README.md)
 
 ### Security
 
+- [soulsoft_formats_asn1](https://gitcode.com/soulsoft/asn1) - Read and write ASN.1 data using BER, CER or DER, with streaming output and support for nested structures.
 - [jwt4cj](https://gitcode.com/Cangjie-TPC/jwt4cj) - Generate and verify JSON Web Tokens, supporting payload validation, HMAC signing and verification, RSA signing and verification, and ECDSA signing and verification.
 - [md2_cj](https://gitcode.com/Cangjie-TPC/md2_cj) - Cangjie version of MD2 digest algorithm.
 - [casbin4cj](https://gitcode.com/ZhaoJun-zfh/casbin4cj) - Define authorization policies using Casbin’s PERM model, access control lists and role-based access control.
